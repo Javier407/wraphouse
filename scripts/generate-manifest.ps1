@@ -74,7 +74,7 @@ foreach ($folder in $imageFolders) {
 
   # Archivos de imagen en la carpeta (png y webp)
   $imageFiles = Get-ChildItem -Path $folder.FullName -File |
-    Where-Object { $_.Extension -in @('.png','.webp') } |
+    Where-Object { $_.Extension -eq '.png' -or ($_.Extension -eq '.webp' -and -not (Test-Path ([System.IO.Path]::ChangeExtension($_.FullName, '.png')))) } |
     Sort-Object Name
 
   if ($imageFiles.Count -eq 0) { continue }
