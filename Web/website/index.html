@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content">
   <meta name="description" content="Wrap, vinilo y PPF para motos en Bogotá. Diseño exclusivo, protección de pintura, detailing y corrección de rayones. ★5.0 en Google. Cotiza por WhatsApp.">
   <meta name="keywords" content="personalización de motos Bogotá, PPF motos Bogotá, vinilo para moto, wrap moto, detailing motos Bogotá, diseño de motos deportivas, corrección de rayones moto, protección de pintura moto, Paint Protection Film moto, GIXXER, Apache RTR, Dominar, Wrap House Design">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -144,9 +144,9 @@
        VARIABLES & RESET
     ============================================================ */
     :root {
-      --black:      #050505;
-      --carbon:     #111111;
-      --carbon-2:   #181818;
+      --black:      #141619;
+      --carbon:     #1d2024;
+      --carbon-2:   #25292e;
       --green:      #55ff66;
       --green-dim:  rgba(85,255,102,.12);
       --green-glow: 0 0 40px rgba(85,255,102,.45);
@@ -199,8 +199,8 @@
     /* ============================================================
        NAVBAR
     ============================================================ */
-    .nav { position:fixed;top:0;left:0;right:0;z-index:1000;padding:16px 0;transition:all .4s var(--ease);background:rgba(5,5,5,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px); }
-    .nav.solid { background:rgba(5,5,5,.92);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);padding:10px 0;border-bottom:1px solid rgba(85,255,102,.08); }
+    .nav { position:fixed;top:0;left:0;right:0;z-index:1000;padding:16px 0;transition:all .4s var(--ease);background:rgba(20,22,25,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px); }
+    .nav.solid { background:rgba(20,22,25,.92);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);padding:10px 0;border-bottom:1px solid rgba(85,255,102,.08); }
 
     .nav-inner { display:flex;align-items:center;justify-content:space-between;max-width:1280px;margin:0 auto;padding:0 28px; }
 
@@ -301,38 +301,18 @@
     .sec-sub { font-size:15px;color:rgba(245,245,245,.48);margin-top:14px;max-width:460px;line-height:1.65; }
 
     /* Fila por modelo */
-    .nf-row { margin-top:56px; }
-    .nf-row-head { display:flex;align-items:baseline;gap:16px;margin-bottom:18px;padding:0 52px; }
-    .nf-model { font-family:var(--display);font-size:clamp(28px,4vw,48px);letter-spacing:2px;line-height:1; }
-    .nf-badge { font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--green);opacity:.7; }
 
     /* Rail con bordes difuminados */
-    .nf-rail-wrap { position:relative; }
-    .nf-rail-wrap::before,.nf-rail-wrap::after { content:'';position:absolute;top:0;bottom:0;width:70px;z-index:2;pointer-events:none; }
-    .nf-rail-wrap::before { left:0;background:linear-gradient(to right,var(--black),transparent); }
-    .nf-rail-wrap::after  { right:0;background:linear-gradient(to left,var(--black),transparent); }
 
     /* Pista horizontal */
-    .nf-rail { display:flex;gap:8px;padding:6px 52px 20px;overflow-x:auto;scroll-behavior:smooth;scrollbar-width:none;scroll-snap-type:x mandatory; }
-    .nf-rail::-webkit-scrollbar { display:none; }
 
     /* Tarjeta */
-    .nf-card { flex:0 0 260px;height:158px;border-radius:8px;overflow:hidden;position:relative;cursor:pointer;scroll-snap-align:start;border:2px solid transparent;transition:transform .3s var(--ease),border-color .3s,box-shadow .3s,flex-basis .3s; }
-    .nf-card:hover { transform:scale(1.07);border-color:rgba(85,255,102,.55);box-shadow:0 12px 40px rgba(0,0,0,.7),0 0 24px rgba(85,255,102,.18);z-index:10;flex-basis:280px; }
-    .nf-card img { width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease); }
-    .nf-card:hover img { transform:scale(1.1); }
     .nf-card-ov { position:absolute;inset:0;background:linear-gradient(to top,rgba(5,5,5,.88) 0%,transparent 55%);opacity:0;transition:opacity .3s; }
-    .nf-card:hover .nf-card-ov { opacity:1; }
     .nf-card-label { position:absolute;bottom:0;left:0;right:0;padding:10px 12px;opacity:0;transform:translateY(5px);transition:all .3s; }
-    .nf-card:hover .nf-card-label { opacity:1;transform:translateY(0); }
     .nf-card-name { font-family:var(--display);font-size:16px;letter-spacing:.5px; }
     .nf-card-price { font-family:var(--body);font-size:11px;font-weight:700;color:var(--green);letter-spacing:.3px;margin-top:3px; }
 
     /* Botones de flecha — siempre visibles */
-    .nf-btn { position:absolute;top:50%;transform:translateY(-50%);background:rgba(10,10,10,.82);backdrop-filter:blur(10px);border:1px solid rgba(85,255,102,.22);color:var(--green);width:40px;height:88px;border-radius:6px;cursor:pointer;font-size:18px;z-index:3;transition:all .3s;display:flex;align-items:center;justify-content:center; }
-    .nf-btn:hover { background:rgba(85,255,102,.18);border-color:rgba(85,255,102,.55);box-shadow:0 0 22px rgba(85,255,102,.18); }
-    .nf-prev { left:0; }
-    .nf-next { right:0; }
 
     /* LIGHTBOX */
     .lb { position:fixed;inset:0;background:rgba(5,5,5,.97);z-index:9000;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .35s; }
@@ -756,7 +736,6 @@
       .process-flow::before { display:none; }
       .stats-grid { grid-template-columns:repeat(2,1fr); }
       .footer-grid { grid-template-columns:1fr 1fr; }
-      .nf-rail-wrap::before,.nf-rail-wrap::after { display:none; }
     }
 
     /* ── MÓVIL (≤768px) ── */
@@ -797,12 +776,6 @@
       .sec-sub { font-size:13px; }
 
       /* Netflix carrusel */
-      .nf-row { margin-top:40px; }
-      .nf-row-head { padding:0 52px;margin-bottom:14px; }
-      .nf-model { font-size:clamp(22px,6vw,36px); }
-      .nf-rail { padding:6px 52px 16px;gap:8px; }
-      .nf-card { flex:0 0 160px;height:97px; }
-      .nf-btn { width:36px;height:72px;font-size:15px; }
 
       /* Proceso */
       .proc { padding:0 20px 44px; }
@@ -839,9 +812,6 @@
       .stat-n { font-size:34px; }
 
       /* Netflix */
-      .nf-card { flex:0 0 140px;height:85px; }
-      .nf-btn { width:30px;height:60px;font-size:13px; }
-      .nf-row-head,.nf-rail { padding-left:38px;padding-right:38px; }
 
       /* PPF */
       .ppf-feats { grid-template-columns:1fr; }
@@ -984,6 +954,91 @@
     /* ── VALIDACIÓN INLINE FORMULARIO ─────────────────────── */
     .cq-error { font-size:11px; color:#ff6b6b; margin-top:5px; display:none; }
     .cq-input.invalid, .cq-textarea.invalid { border-color:#ff6b6b !important; box-shadow:0 0 0 3px rgba(255,107,107,.12) !important; }
+    /* ============================================================
+       REDISEÑO 2026-12: portada compacta, videos, portafolio en rejilla
+    ============================================================ */
+    .hero { height:clamp(620px,78vh,680px);min-height:0;align-items:center; }
+    .hero-ov-bot { height:150px; }
+    .hero-content { padding:96px 28px 36px;display:grid;grid-template-columns:1fr;gap:40px;align-items:center; }
+    .hero-h1 { font-size:clamp(40px,5.4vw,76px);line-height:1;text-transform:uppercase;margin-bottom:18px;animation:fadeUp .8s var(--ease-out) .2s both; }
+    .hero-h1 span { color:var(--green);display:block; }
+    .hero-sub { margin-bottom:30px;animation-delay:.35s; }
+    .hero-btns { animation-delay:.5s; }
+    .btn-ghost { display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid rgba(245,245,245,.35);border-radius:100px;color:var(--white);font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:15px 28px;transition:border-color .2s,color .2s; }
+    .btn-ghost:hover { border-color:var(--green);color:var(--green); }
+    .hero-featured { display:none; }
+    @media (min-width:1100px) {
+      .hero-content { grid-template-columns:1fr 270px; }
+      .hero-featured { display:block;width:270px; }
+    }
+
+    .sec-videos { padding:56px 0 64px;scroll-margin-top:60px; }
+    .vid-head { display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:26px; }
+    .vid-head h2 { font-family:var(--display);font-weight:800;font-size:clamp(30px,4vw,46px);line-height:1;text-transform:uppercase; }
+    .vid-head a { color:var(--green);font-size:13px;font-weight:600; }
+    .vid-row { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px; }
+    .vid-card { margin:0;background:var(--carbon);border:1px solid var(--w10);border-radius:16px;padding:10px;display:flex;flex-direction:column;gap:8px;scroll-snap-align:start; }
+    .vid-frame { position:relative;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:#000; }
+    .vid-frame img,.vid-frame iframe { position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0; }
+    .vid-play { position:absolute;inset:0;width:100%;display:flex;align-items:center;justify-content:center;background:linear-gradient(to top,rgba(0,0,0,.6),transparent 55%);border:0;cursor:pointer; }
+    .vid-play i { width:62px;height:62px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;transition:transform .2s; }
+    .vid-play i::after { content:'';border-style:solid;border-width:11px 0 11px 18px;border-color:transparent transparent transparent #0b0c0e;margin-left:5px; }
+    .vid-play:hover i { transform:scale(1.08); }
+    .vid-card figcaption { display:flex;flex-direction:column;gap:2px;padding:0 4px 4px; }
+    .vid-card b { font-size:13.5px;font-weight:600;color:var(--white); }
+    .vid-card figcaption a { font-size:12px;color:rgba(245,245,245,.6);text-decoration:underline; }
+    .vid-card figcaption a:hover { color:var(--green); }
+    @media (min-width:1100px) { .vid-row { grid-template-columns:repeat(3,minmax(0,270px));justify-content:center; } }
+    @media (max-width:1099px) {
+      .vid-row { display:flex;overflow-x:auto;gap:14px;scroll-snap-type:x mandatory;padding-bottom:10px; }
+      .vid-card { flex:0 0 min(38%,270px); }
+    }
+    @media (max-width:600px) { .vid-card { flex-basis:72%; } .sec-videos { padding:32px 0 44px; } }
+
+    .nf-grid { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:1280px;margin:0 auto;padding:0 28px; }
+    .nf-card { position:relative;background:var(--carbon);border:1px solid var(--w10);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s; }
+    .nf-card:hover { border-color:rgba(85,255,102,.5); }
+    .nf-card[hidden] { display:none; }
+    .nf-photo { display:block;width:100%;aspect-ratio:4/3;padding:0;border:0;background:#000;cursor:zoom-in; }
+    .nf-photo img { width:100%;height:100%;object-fit:cover;display:block; }
+    .nf-info { padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1; }
+    .nf-card-name { font-family:var(--display);font-size:20px;letter-spacing:.5px;line-height:1.1; }
+    .nf-meta { font-size:12px;color:rgba(245,245,245,.6); }
+    .nf-actions { display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:10px; }
+    .nf-quote,.lb-quote { background:var(--green);color:#0b0c0e;border:0;border-radius:100px;font-family:var(--body);font-size:12px;font-weight:700;padding:10px 16px;cursor:pointer; }
+    .nf-actions a { font-size:12px;color:var(--green);text-decoration:underline; }
+    .lb-info { text-align:center; }
+    .lb-quote { margin-top:10px; }
+    .nf-more { display:block;margin:30px auto 0;background:transparent;border:1px solid rgba(85,255,102,.5);color:var(--green);border-radius:100px;font-family:var(--body);font-size:13px;font-weight:700;padding:13px 28px;cursor:pointer; }
+    .nf-more[hidden] { display:none; }
+    @media (max-width:1024px) { .nf-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media (max-width:600px) { .nf-grid { grid-template-columns:1fr;padding:0 16px; } }
+
+    .pd-panel { grid-template-columns:minmax(0,760px);justify-content:center; }
+    .pd-panel[hidden] { display:none; }
+    .pd-vlink { display:inline-block;margin-top:22px;color:var(--green);font-size:13px;font-weight:600; }
+
+    @media (max-width:1024px) {
+      .nav-links { display:none; }
+      .hamburger { display:flex; }
+      .mobile-ov { display:flex; }
+    }
+    .mobile-ov a { font-size:36px; }
+    @media (max-width:768px) {
+      .hero { height:auto;min-height:min(600px,76svh); }
+      .hero-content { padding:96px 20px 34px; }
+      .hero-btns { flex-direction:row;gap:10px; }
+      .hero-btns .btn-primary,.hero-btns .btn-ghost { flex:1;width:auto;padding:15px 12px;justify-content:center; }
+      .scroll-hint { display:none; }
+    }
+    .scroll-hint { display:none; }
+
+    /* Cotizador: botón de envío siempre alcanzable y sin nada encima */
+    .modal-overlay { height:100dvh;height:var(--vvh,100dvh);bottom:auto; }
+    .modal-box { max-height:calc(var(--vvh,100dvh) - 24px);overflow-y:auto; }
+    .modal-submit { position:sticky;bottom:-14px;box-shadow:0 14px 0 8px #0f0f0f; }
+    body.modal-open #whc, body.modal-open .float-stack, body.modal-open .wa-chat { display:none !important; }
+
   </style>
 </head>
 <body>
@@ -994,12 +1049,13 @@
 
 <!-- MOBILE MENU -->
 <div class="mobile-ov" id="mobileOv">
-  <a href="#inicio"           onclick="closeMenu()">Inicio</a>
-  <a href="#disenos"          onclick="closeMenu()">Diseños</a>
-  <a href="#ppf"              onclick="closeMenu()">PPF & Detailing</a>
-  <a href="#empresas"         onclick="closeMenu()">Empresas</a>
-  <a href="#nosotros"         onclick="closeMenu()">Nosotros</a>
-  <a href="#contacto"         onclick="closeMenu()">Contacto</a>
+  <a href="#inicio"   onclick="closeMenu()">Inicio</a>
+  <a href="#videos"   onclick="closeMenu()">Videos</a>
+  <a href="#disenos"  onclick="closeMenu()">Diseños</a>
+  <a href="#nosotros" onclick="closeMenu()">Antes y después</a>
+  <a href="#ppf"      onclick="closeMenu()">PPF & Detailing</a>
+  <a href="#empresas" onclick="closeMenu()">Empresas</a>
+  <a href="#contacto" onclick="closeMenu()">Contacto</a>
 </div>
 
 <!-- ============================================================
@@ -1013,10 +1069,11 @@
     </a>
     <ul class="nav-links">
       <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#videos">Videos</a></li>
       <li><a href="#disenos">Diseños</a></li>
+      <li><a href="#nosotros">Antes y después</a></li>
       <li><a href="#ppf">PPF & Detailing</a></li>
       <li><a href="#empresas">Empresas</a></li>
-      <li><a href="#nosotros">Nosotros</a></li>
       <li><a href="#contacto" class="btn-nav">Contacto</a></li>
     </ul>
     <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menú">
@@ -1037,19 +1094,16 @@
   <div class="hero-ov-bot"></div>
 
   <div class="hero-content">
-    <p class="hero-eyebrow">Wrap, PPF y Diseño para Motos · Bogotá, Colombia</p>
-    <h1 class="hero-h1">
-      <span class="h1-line"><span class="h1-word">DISEÑAMOS.</span></span>
-      <span class="h1-line"><span class="h1-word">PROTEGEMOS.</span></span>
-      <span class="h1-line"><span class="h1-word">TRANSFORMAMOS.</span></span>
-    </h1>
-    <p class="hero-sub">Personalización de motos deportivas en Bogotá: wrap, vinilo, PPF y detailing. Diseñamos según tu gusto, con calidad premium y entrega a tiempo.</p>
+    <div class="hero-copy">
+    <p class="hero-eyebrow">Wrap · PPF · Detailing</p>
+    <h1 class="hero-h1">Personalización de motos <span>en Bogotá</span></h1>
+    <p class="hero-sub">Wrap, vinilo, PPF y detailing para motos deportivas. Diseñamos a tu gusto y entregamos a tiempo.</p>
     <div class="hero-btns">
-      <button class="btn-primary" id="btnOpenCotiza">
-        Cotiza ya
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </button>
+      <a class="btn-ghost" href="#disenos">Ver trabajos</a>
+      <button class="btn-primary" id="btnOpenCotiza">Cotizar</button>
     </div>
+    </div>
+    <div class="hero-featured" id="heroFeatured"></div>
   </div>
 
   <div class="scroll-hint">
@@ -1066,6 +1120,45 @@
 <!-- ============================================================
      NETFLIX DISEÑOS
 ============================================================ -->
+<section class="sec-videos" id="videos">
+  <div class="container">
+    <div class="vid-head">
+      <h2>Videos del <span style="color:var(--green)">taller</span></h2>
+      <a href="https://www.tiktok.com/@wraphouse_design_oficial" target="_blank" rel="noopener">Más en TikTok →</a>
+    </div>
+    <div class="vid-row" id="vidRow">
+      <figure class="vid-card" id="vidDestacado" data-video="7662849372916288786" data-servicio="PPF">
+        <div class="vid-frame">
+          <img src="images/thumbs/ppf/ppf02.webp" alt="Instalación de PPF — Wrap House Design" loading="lazy" decoding="async">
+          <button type="button" class="vid-play" aria-label="Reproducir: Instalación de PPF"><i></i></button>
+        </div>
+        <figcaption><b>Instalación de PPF</b><a href="https://www.tiktok.com/@wraphouse_design_oficial/video/7662849372916288786" target="_blank" rel="noopener">Ver en TikTok</a></figcaption>
+      </figure>
+      <figure class="vid-card" data-video="7626856388559408391" data-servicio="PPF">
+        <div class="vid-frame">
+          <img src="images/thumbs/ppf/ppf04.webp" alt="Protección PPF en el taller — Wrap House Design" loading="lazy" decoding="async">
+          <button type="button" class="vid-play" aria-label="Reproducir: Protección PPF en el taller"><i></i></button>
+        </div>
+        <figcaption><b>Protección PPF en el taller</b><a href="https://www.tiktok.com/@wraphouse_design_oficial/video/7626856388559408391" target="_blank" rel="noopener">Ver en TikTok</a></figcaption>
+      </figure>
+      <figure class="vid-card" data-video="7649485563631783176" data-servicio="Detailing">
+        <div class="vid-frame">
+          <img src="images/thumbs/ppf/ppf01.webp" alt="Detailing y brillo — Wrap House Design" loading="lazy" decoding="async">
+          <button type="button" class="vid-play" aria-label="Reproducir: Detailing y brillo"><i></i></button>
+        </div>
+        <figcaption><b>Detailing y brillo</b><a href="https://www.tiktok.com/@wraphouse_design_oficial/video/7649485563631783176" target="_blank" rel="noopener">Ver en TikTok</a></figcaption>
+      </figure>
+      <figure class="vid-card" data-video="7646510911741775122" data-servicio="Detailing">
+        <div class="vid-frame">
+          <img src="images/thumbs/ppf/ppf05.webp" alt="Detailing en el taller — Wrap House Design" loading="lazy" decoding="async">
+          <button type="button" class="vid-play" aria-label="Reproducir: Detailing en el taller"><i></i></button>
+        </div>
+        <figcaption><b>Detailing en el taller</b><a href="https://www.tiktok.com/@wraphouse_design_oficial/video/7646510911741775122" target="_blank" rel="noopener">Ver en TikTok</a></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <!-- LIGHTBOX -->
 <div class="lb" id="lightbox">
   <button class="lb-close" id="lbClose">&#215;</button>
@@ -1076,6 +1169,7 @@
     <p class="lb-info-tag" id="lbTag"></p>
     <p class="lb-info-name" id="lbName"></p>
     <p class="lb-info-price" id="lbPrice"></p>
+    <button type="button" class="lb-quote" id="lbQuote">Cotizar este diseño</button>
   </div>
 </div>
 
@@ -1101,91 +1195,6 @@
   </div>
 
 
-</section>
-
-<!-- ============================================================
-     PROBLEMA
-============================================================ -->
-<!-- ============================================================
-     PPF & DETAILING
-============================================================ -->
-<section class="sec-ppf" id="ppf">
-  <div class="container">
-    <div class="ppf-intro">
-      <p class="tag reveal" style="justify-content:center">PPF & Detailing</p>
-      <h2 class="ppf-title reveal d1" style="text-align:center">PROTEGE TU INVERSIÓN.<br><span class="gn">MANTÉN EL BRILLO.</span></h2>
-      <p class="ppf-text reveal d2" style="text-align:center;max-width:660px;margin:18px auto 0">El PPF es una segunda piel invisible que absorbe impactos, resiste rayones y se autorrepara con el calor. Con nuestro detailing, tu moto siempre luce como recién salida del estudio.</p>
-      <div class="ppf-feats reveal d2">
-        <div class="ppf-feat"><span class="ppf-feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3.1 7.7-7 9-3.9-1.3-7-4.4-7-9V6l7-3z"/></svg></span><div class="ppf-feat-title">Protección Total</div><div class="ppf-feat-text">Resistente a impactos, abrasión y partículas</div></div>
-        <div class="ppf-feat"><span class="ppf-feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 11-2.6-6.3M21 4.5V9h-4.5"/></svg></span><div class="ppf-feat-title">Autorregeneración</div><div class="ppf-feat-text">Rayones superficiales desaparecen con el calor</div></div>
-        <div class="ppf-feat"><span class="ppf-feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></span><div class="ppf-feat-title">Invisible</div><div class="ppf-feat-text">Preserva el color original con total claridad</div></div>
-        <div class="ppf-feat"><span class="ppf-feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5.6 5.6L4.2 4.2M19.8 19.8l-1.4-1.4M18.4 5.6l1.4-1.4M4.2 19.8l1.4-1.4"/></svg></span><div class="ppf-feat-title">Anti UV</div><div class="ppf-feat-text">Bloquea la radiación que decolora y oxida</div></div>
-      </div>
-    </div>
-
-    <!-- ── PPF & DETAILING · pestañas con proceso + resultados en TikTok ── -->
-    <div class="pd" id="proceso">
-      <div class="faq-head">
-        <p class="tag reveal" style="justify-content:center">Proceso & resultados</p>
-        <h2 class="ppf-title reveal d1" style="font-size:clamp(34px,4.5vw,56px);text-align:center">CÓMO LO <span class="gn">HACEMOS</span></h2>
-      </div>
-      <p class="faq-sub reveal d2">Elige un servicio y mira el proceso paso a paso y el resultado real en video.</p>
-
-      <div class="pd-tabs reveal d2" id="pdTabs">
-        <div class="pd-tabbar" role="tablist" aria-label="Servicios">
-          <button class="pd-tab active" data-tab="ppf" role="tab" aria-selected="true"><span class="pd-tab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3.1 7.7-7 9-3.9-1.3-7-4.4-7-9V6l7-3z"/></svg></span>PPF</button>
-          <button class="pd-tab" data-tab="detailing" role="tab" aria-selected="false"><span class="pd-tab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.5 2.5M15.2 15.2l2.5 2.5M17.7 6.3l-2.5 2.5M8.8 15.2l-2.5 2.5"/></svg></span>Detailing</button>
-          <span class="pd-ind" aria-hidden="true"></span>
-        </div>
-
-        <!-- PANEL · PPF -->
-        <div class="pd-panel active" data-panel="ppf" role="tabpanel">
-          <div class="pd-lead">
-            <h3 class="pd-h3">Protección PPF</h3>
-            <p class="pd-p">Una segunda piel invisible que absorbe impactos, resiste rayones y se autorrepara con el calor del sol. Nuestro proceso:</p>
-            <ol class="pd-steps">
-              <li><span class="pd-num">1</span><div><b>Evaluación y limpieza profunda</b><span>Inspeccionamos y descontaminamos cada superficie.</span></div></li>
-              <li><span class="pd-num">2</span><div><b>Medición y corte de precisión</b><span>Patrones a medida para cada pieza de tu moto.</span></div></li>
-              <li><span class="pd-num">3</span><div><b>Aplicación y termoformado</b><span>Moldeamos la lámina con calor para un ajuste perfecto.</span></div></li>
-              <li><span class="pd-num">4</span><div><b>Sellado y curado</b><span>Garantía de 5 años con lámina importada.</span></div></li>
-            </ol>
-          </div>
-          <div class="pd-videos" data-videos="ppf">
-            <figure class="tt-frame"><div class="tt-embed"><span class="tt-skel">TikTok</span><iframe data-src="https://www.tiktok.com/player/v1/7662849372916288786" loading="lazy" allow="autoplay;fullscreen" allowfullscreen title="PPF — Wrap House Design"></iframe></div></figure>
-            <figure class="tt-frame"><div class="tt-embed"><span class="tt-skel">TikTok</span><iframe data-src="https://www.tiktok.com/player/v1/7626856388559408391" loading="lazy" allow="autoplay;fullscreen" allowfullscreen title="PPF — Wrap House Design"></iframe></div></figure>
-          </div>
-        </div>
-
-        <!-- PANEL · DETAILING -->
-        <div class="pd-panel" data-panel="detailing" role="tabpanel" hidden>
-          <div class="pd-lead">
-            <h3 class="pd-h3">Detailing & acabado</h3>
-            <p class="pd-p">Devolvemos —y superamos— el brillo de fábrica. Corrección, limpieza técnica y protección profesional, paso a paso:</p>
-            <ol class="pd-steps">
-              <li><span class="pd-num">1</span><div><b>Lavado técnico por capas</b><span>Prelavado, espuma activa y secado sin marcas ni remolinos.</span></div></li>
-              <li><span class="pd-num">2</span><div><b>Descontaminación</b><span>Barro (clay) y removedor de hierro para una base perfectamente limpia.</span></div></li>
-              <li><span class="pd-num">3</span><div><b>Corrección de pintura</b><span>Pulido que elimina rayones, opacidad y devuelve la profundidad del color.</span></div></li>
-              <li><span class="pd-num">4</span><div><b>Protección y sellado</b><span>Sellador o recubrimiento cerámico para un brillo que dura meses.</span></div></li>
-              <li><span class="pd-num">5</span><div><b>Detalle final</b><span>Plásticos, cadena, rines y suspensión: cada rincón queda impecable.</span></div></li>
-            </ol>
-            <div class="pd-includes">
-              <span class="pd-inc-label">Incluye</span>
-              <span class="pd-chip">Lavado premium</span>
-              <span class="pd-chip">Descontaminación</span>
-              <span class="pd-chip">Pulido / corrección</span>
-              <span class="pd-chip">Sellado cerámico</span>
-              <span class="pd-chip">Brillo de motor</span>
-            </div>
-          </div>
-          <div class="pd-videos" data-videos="detailing">
-            <figure class="tt-frame"><div class="tt-embed"><span class="tt-skel">TikTok</span><iframe data-src="https://www.tiktok.com/player/v1/7649485563631783176" loading="lazy" allow="autoplay;fullscreen" allowfullscreen title="Detailing — Wrap House Design"></iframe></div></figure>
-            <figure class="tt-frame"><div class="tt-embed"><span class="tt-skel">TikTok</span><iframe data-src="https://www.tiktok.com/player/v1/7646510911741775122" loading="lazy" allow="autoplay;fullscreen" allowfullscreen title="Detailing — Wrap House Design"></iframe></div></figure>
-          </div>
-        </div>
-      </div>
-    </div>
-
-  </div>
 </section>
 
 <!-- ============================================================
@@ -1216,6 +1225,84 @@
     <p class="ba-hint">← Desliza para comparar →</p>
   </div>
 </section>
+
+<!-- ============================================================
+     PROBLEMA
+============================================================ -->
+<!-- ============================================================
+     PPF & DETAILING
+============================================================ -->
+<section class="sec-ppf" id="ppf">
+  <div class="container">
+    <div class="ppf-intro">
+      <p class="tag reveal" style="justify-content:center">PPF & Detailing</p>
+      <h2 class="ppf-title reveal d1" style="text-align:center">PROTEGE TU INVERSIÓN.<br><span class="gn">MANTÉN EL BRILLO.</span></h2>
+      <p class="ppf-text reveal d2" style="text-align:center;max-width:660px;margin:18px auto 0">El PPF es una segunda piel invisible que absorbe impactos, resiste rayones y se autorrepara con el calor. Con nuestro detailing, tu moto siempre luce como recién salida del estudio.</p>
+      <div class="ppf-feats reveal d2">
+        <div class="ppf-feat"><span class="ppf-feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3.1 7.7-7 9-3.9-1.3-7-4.4-7-9V6l7-3z"/></svg></span><div class="ppf-feat-title">Protección Total</div><div class="ppf-feat-text">Resistente a impactos, abrasión y partículas</div></div>
+        <div class="ppf-feat"><span class="ppf-feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 11-2.6-6.3M21 4.5V9h-4.5"/></svg></span><div class="ppf-feat-title">Autorregeneración</div><div class="ppf-feat-text">Rayones superficiales desaparecen con el calor</div></div>
+        <div class="ppf-feat"><span class="ppf-feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></span><div class="ppf-feat-title">Invisible</div><div class="ppf-feat-text">Preserva el color original con total claridad</div></div>
+        <div class="ppf-feat"><span class="ppf-feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5.6 5.6L4.2 4.2M19.8 19.8l-1.4-1.4M18.4 5.6l1.4-1.4M4.2 19.8l1.4-1.4"/></svg></span><div class="ppf-feat-title">Anti UV</div><div class="ppf-feat-text">Bloquea la radiación que decolora y oxida</div></div>
+      </div>
+    </div>
+
+    <!-- ── PPF & DETAILING · pestañas con proceso + resultados en TikTok ── -->
+    <div class="pd" id="proceso">
+      <div class="faq-head">
+        <p class="tag reveal" style="justify-content:center">Proceso & resultados</p>
+        <h2 class="ppf-title reveal d1" style="font-size:clamp(34px,4.5vw,56px);text-align:center">CÓMO LO <span class="gn">HACEMOS</span></h2>
+      </div>
+      <p class="faq-sub reveal d2">Elige un servicio y mira el proceso paso a paso. <a class="pd-vlink" href="#videos">Ver videos del taller →</a></p>
+
+      <div class="pd-tabs reveal d2" id="pdTabs">
+        <div class="pd-tabbar" role="tablist" aria-label="Servicios">
+          <button class="pd-tab active" data-tab="ppf" role="tab" aria-selected="true"><span class="pd-tab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3.1 7.7-7 9-3.9-1.3-7-4.4-7-9V6l7-3z"/></svg></span>PPF</button>
+          <button class="pd-tab" data-tab="detailing" role="tab" aria-selected="false"><span class="pd-tab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.5 2.5M15.2 15.2l2.5 2.5M17.7 6.3l-2.5 2.5M8.8 15.2l-2.5 2.5"/></svg></span>Detailing</button>
+          <span class="pd-ind" aria-hidden="true"></span>
+        </div>
+
+        <!-- PANEL · PPF -->
+        <div class="pd-panel active" data-panel="ppf" role="tabpanel">
+          <div class="pd-lead">
+            <h3 class="pd-h3">Protección PPF</h3>
+            <p class="pd-p">Una segunda piel invisible que absorbe impactos, resiste rayones y se autorrepara con el calor del sol. Nuestro proceso:</p>
+            <ol class="pd-steps">
+              <li><span class="pd-num">1</span><div><b>Evaluación y limpieza profunda</b><span>Inspeccionamos y descontaminamos cada superficie.</span></div></li>
+              <li><span class="pd-num">2</span><div><b>Medición y corte de precisión</b><span>Patrones a medida para cada pieza de tu moto.</span></div></li>
+              <li><span class="pd-num">3</span><div><b>Aplicación y termoformado</b><span>Moldeamos la lámina con calor para un ajuste perfecto.</span></div></li>
+              <li><span class="pd-num">4</span><div><b>Sellado y curado</b><span>Garantía de 5 años con lámina importada.</span></div></li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- PANEL · DETAILING -->
+        <div class="pd-panel" data-panel="detailing" role="tabpanel" hidden>
+          <div class="pd-lead">
+            <h3 class="pd-h3">Detailing & acabado</h3>
+            <p class="pd-p">Devolvemos —y superamos— el brillo de fábrica. Corrección, limpieza técnica y protección profesional, paso a paso:</p>
+            <ol class="pd-steps">
+              <li><span class="pd-num">1</span><div><b>Lavado técnico por capas</b><span>Prelavado, espuma activa y secado sin marcas ni remolinos.</span></div></li>
+              <li><span class="pd-num">2</span><div><b>Descontaminación</b><span>Barro (clay) y removedor de hierro para una base perfectamente limpia.</span></div></li>
+              <li><span class="pd-num">3</span><div><b>Corrección de pintura</b><span>Pulido que elimina rayones, opacidad y devuelve la profundidad del color.</span></div></li>
+              <li><span class="pd-num">4</span><div><b>Protección y sellado</b><span>Sellador o recubrimiento cerámico para un brillo que dura meses.</span></div></li>
+              <li><span class="pd-num">5</span><div><b>Detalle final</b><span>Plásticos, cadena, rines y suspensión: cada rincón queda impecable.</span></div></li>
+            </ol>
+            <div class="pd-includes">
+              <span class="pd-inc-label">Incluye</span>
+              <span class="pd-chip">Lavado premium</span>
+              <span class="pd-chip">Descontaminación</span>
+              <span class="pd-chip">Pulido / corrección</span>
+              <span class="pd-chip">Sellado cerámico</span>
+              <span class="pd-chip">Brillo de motor</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
 
 <!-- ============================================================
      PROCESO
@@ -1650,16 +1737,6 @@ document.querySelectorAll('.stat-n[data-target]').forEach(el=>co.observe(el));
     root.querySelectorAll('.reveal:not(.on)').forEach(el => revealObs.observe(el));
   }
 
-  /* ── Rails: delegación de eventos (funciona con DOM dinámico) ── */
-  document.getElementById('nf-container').addEventListener('click', e => {
-    const btn = e.target.closest('.nf-btn');
-    if (!btn) return;
-    const rail = document.getElementById(btn.dataset.rail);
-    if (!rail) return;
-    const step = rail.clientWidth * 0.75;
-    rail.scrollBy({ left: btn.classList.contains('nf-prev') ? -step : step, behavior: 'smooth' });
-  });
-
   /* ── Lightbox ── */
   const lb    = document.getElementById('lightbox');
   const lbImg = document.getElementById('lbImg');
@@ -1690,60 +1767,71 @@ document.querySelectorAll('.stat-n[data-target]').forEach(el=>co.observe(el));
     if (e.key === 'ArrowRight') lbOpen((lbCur + 1) % lbData.length);
   });
 
-  /* Delegación de clicks en cards (funciona con DOM dinámico) */
+  /* Delegación de clicks: foto → visor · botón → cotizador */
   document.getElementById('nf-container').addEventListener('click', e => {
     const card = e.target.closest('.nf-card');
     if (!card) return;
+    if (e.target.closest('.nf-quote')) { quoteDesign(card.dataset); return; }
+    if (!e.target.closest('.nf-photo')) return;
+    lbData = allDesigns.filter(d => current === 'all' || d.group === current);
     const i = lbData.findIndex(d => d.src === card.dataset.src && d.name === card.dataset.name);
     if (i >= 0) lbOpen(i);
   });
 
+  function quoteDesign(d) {
+    if (window.WH_openQuote) window.WH_openQuote({ moto: d.model, servicio: d.service || 'Wrap Vinilo', diseno: d.name, origen: 'portafolio' });
+  }
+  document.getElementById('lbQuote').addEventListener('click', () => { const d = lbData[lbCur]; lbClose(); quoteDesign(d); });
+
   /* ── Construir card de forma segura (sin XSS) ── */
-  function buildCard(d, modelLabel) {
-    const card = document.createElement('div');
-    card.className = 'nf-card';
-    card.dataset.src   = d.src;
-    card.dataset.tag   = d.tag   || '';
-    card.dataset.name  = d.name  || '';
-    if (d.price) card.dataset.price = d.price;
+  function el(tag, cls, text) {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text) n.textContent = text;
+    return n;
+  }
+  function buildCard(d) {
+    const card = el('article', 'nf-card');
+    Object.assign(card.dataset, { src: d.src, name: d.name, model: d.model, service: d.service, group: d.group });
+    const photo = el('button', 'nf-photo');
+    photo.type = 'button';
     const img = document.createElement('img');
     img.setAttribute('loading', 'lazy');
     // miniatura WebP (scripts/optimize-images.py); si no existe, usa el PNG original
     img.setAttribute('src', d.src.replace(/^images\//, 'images/thumbs/').replace(/\.png$/i, '.webp'));
-    img.setAttribute('onerror', 'this.onerror=null;this.src=this.parentNode.dataset.src');
+    img.onerror = () => { img.onerror = null; img.src = d.src; };
     img.decoding = 'async';
     // alt descriptivo con keywords (SEO): diseño + modelo + servicio + ciudad
-    var _nm = d.name || 'personalizado';
-    img.alt     = (/^dise[ñn]o/i.test(_nm) ? _nm : 'Diseño ' + _nm) + (modelLabel ? ' para ' + modelLabel : '') + ' — vinilo y personalización de motos · Wrap House Design Bogotá';
-    const ov    = document.createElement('div');
-    ov.className = 'nf-card-ov';
-    const lbl   = document.createElement('div');
-    lbl.className = 'nf-card-label';
-    const nm    = document.createElement('p');
-    nm.className = 'nf-card-name';
-    nm.textContent = d.name || '';
-    lbl.appendChild(nm);
-    card.append(img, ov, lbl);
-    return card.outerHTML;
+    const nm = d.name || 'personalizado';
+    img.alt = (/^dise[ñn]o/i.test(nm) ? nm : 'Diseño ' + nm) + ' para ' + d.model + ' — vinilo y personalización de motos · Wrap House Design Bogotá';
+    photo.appendChild(img);
+    const info = el('div', 'nf-info');
+    info.append(el('h3', 'nf-card-name', d.name), el('p', 'nf-meta', [d.model, d.service].filter(Boolean).join(' · ')));
+    const actions = el('div', 'nf-actions');
+    const q = el('button', 'nf-quote', 'Cotizar este diseño');
+    q.type = 'button';
+    actions.appendChild(q);
+    if (d.video) {
+      const a = el('a', '', 'Ver video');
+      a.href = d.video; a.target = '_blank'; a.rel = 'noopener';
+      actions.appendChild(a);
+    }
+    info.appendChild(actions);
+    card.append(photo, info);
+    return card;
   }
 
-  /* ── Construir HTML de una fila ── */
-  const delays = ['', 'd1', 'd2', 'd3', 'd4'];
-  function buildRow(model, idx) {
-    const delay = delays[idx % delays.length];
-    return `<div class="nf-row reveal ${delay}" data-model="${idx}">` +
-      `<div class="nf-row-head container">` +
-        `<span class="nf-model">${model.label}</span>` +
-        `<span class="nf-badge">${model.designs.length} diseño${model.designs.length !== 1 ? 's' : ''}</span>` +
-      `</div>` +
-      `<div class="nf-rail-wrap">` +
-        `<button class="nf-btn nf-prev" data-rail="rail${idx}">&#8592;</button>` +
-        `<div class="nf-rail" id="rail${idx}">` +
-          model.designs.map(d => buildCard(d, model.label)).join('') +
-        `</div>` +
-        `<button class="nf-btn nf-next" data-rail="rail${idx}">&#8594;</button>` +
-      `</div>` +
-    `</div>`;
+  /* ── Mostrar por tandas según el filtro ── */
+  let allDesigns = [], current = 'all', limit = 0;
+  const step = () => window.matchMedia('(max-width:600px)').matches ? 6 : 9;
+  function paint(more) {
+    let n = 0;
+    more.hidden = true;
+    document.querySelectorAll('#nf-container .nf-card').forEach(c => {
+      const match = current === 'all' || c.dataset.group === current;
+      c.hidden = !match || ++n > limit;
+      if (match && c.hidden) more.hidden = false;
+    });
   }
 
   /* ── Carga principal ── */
@@ -1756,39 +1844,41 @@ document.querySelectorAll('.stat-n[data-target]').forEach(el=>co.observe(el));
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
 
-      /* Construir todos los modelos en un solo innerHTML (más rápido que múltiples appendChild) */
-      container.innerHTML = data.models.map((m, i) => buildRow(m, i)).join('');
+      /* "service" y "video" son opcionales en designs.json: solo se muestran si están confirmados */
+      allDesigns = data.models.flatMap((m, i) => m.designs.map(d => ({
+        src: d.src, tag: d.tag, name: d.name || '', model: m.label,
+        service: d.service || '', video: d.video || '', group: String(i)
+      })));
+
+      const grid = el('div', 'nf-grid');
+      allDesigns.forEach(d => grid.appendChild(buildCard(d)));
+      const more = el('button', 'nf-more', 'Ver más diseños');
+      more.type = 'button';
+      more.addEventListener('click', () => { limit += step(); paint(more); });
+      container.replaceChildren(grid, more);
+      limit = step();
+      paint(more);
 
       /* Chips de filtro por modelo */
       const filter = document.getElementById('nfFilter');
       if (filter) {
-        const total = data.models.reduce((n, m) => n + m.designs.length, 0);
-        filter.innerHTML = `<button class="nf-chip active" data-model="all">Todos <em>${total}</em></button>` +
+        filter.innerHTML = `<button class="nf-chip active" data-model="all">Todos <em>${allDesigns.length}</em></button>` +
           data.models.map((m, i) => `<button class="nf-chip" data-model="${i}">${m.label}</button>`).join('');
         filter.addEventListener('click', e => {
           const b = e.target.closest('.nf-chip'); if (!b) return;
           filter.querySelectorAll('.nf-chip').forEach(c => c.classList.remove('active'));
           b.classList.add('active');
-          const val = b.dataset.model;
-          container.querySelectorAll('.nf-row').forEach(r => {
-            r.style.display = (val === 'all' || r.dataset.model === val) ? '' : 'none';
-          });
+          current = b.dataset.model;
+          limit = step();
+          paint(more);
         });
       }
 
-      /* Actualizar subtítulo con modelos reales */
-      const names = data.models.map(m => m.label).join(' · ');
-      if (subtitle) subtitle.textContent = names + ' — Clic en cualquier diseño para verlo completo.';
-
-      /* Alimentar lightbox con todos los diseños de todos los modelos */
-      lbData = data.models.flatMap(m => m.designs.map(d => ({ src: d.src, tag: d.tag, name: d.name, price: d.price || '' })));
-
-      /* Activar reveal para los nuevos elementos */
-      observeReveal(container);
+      if (subtitle) subtitle.textContent = data.models.map(m => m.label).join(' · ') + ' — Toca un diseño para verlo completo.';
 
     } catch (err) {
       console.error('[WrapHouse] designs.json no cargó:', err);
-      container.innerHTML = '<p style="text-align:center;color:rgba(245,245,245,.4);padding:60px 20px">No se pudo cargar el portafolio. Recarga la página.</p>';
+      container.innerHTML = '<p style="text-align:center;color:rgba(245,245,245,.6);padding:60px 20px">No se pudo cargar el portafolio. Recarga la página.</p>';
     }
   }
 
@@ -2000,8 +2090,24 @@ setTimeout(()=>{
   const form      = document.getElementById('formCotiza');
 
   // Abrir / cerrar
-  function openModal() { overlay.classList.add('open'); document.body.style.overflow='hidden'; }
-  function closeModal() { overlay.classList.remove('open'); document.body.style.overflow=''; }
+  function openModal() { overlay.classList.add('open'); document.body.classList.add('modal-open'); document.body.style.overflow='hidden'; }
+  function closeModal() { overlay.classList.remove('open'); document.body.classList.remove('modal-open'); document.body.style.overflow=''; }
+
+  // Abrir con un diseño ya elegido (portafolio y visor)
+  window.WH_openQuote = function (p) {
+    document.getElementById('cq-moto').value = p.moto || '';
+    document.getElementById('cq-idea').value = p.diseno ? `Diseño: ${p.diseno}` : '';
+    document.getElementById(p.servicio === 'PPF' ? 'btnPPF' : 'btnWrap').click();
+    openModal();
+    if (window.gtag) gtag('event', 'abrir_cotizador', { seccion: p.origen || 'portafolio' });
+  };
+
+  // Altura visible real (con el teclado del celular abierto)
+  if (window.visualViewport) {
+    const fit = () => document.documentElement.style.setProperty('--vvh', window.visualViewport.height + 'px');
+    window.visualViewport.addEventListener('resize', fit);
+    fit();
+  }
 
   btnOpen.addEventListener('click', openModal);
   btnClose.addEventListener('click', closeModal);
@@ -2178,25 +2284,8 @@ setTimeout(()=>{
 <script>
 (function(){
   /* Subir la sección de reseñas + números ("Resultados reales") justo debajo del hero */
-  const _test = document.querySelector('.sec-test'), _hero = document.getElementById('inicio');
-  if (_test && _hero) _hero.after(_test);
-
-  function loadVideos(container){
-    if(!container) return;
-    var ok = window.WH_consent && window.WH_consent.has('media');
-    container.querySelectorAll('.tt-embed').forEach(function(box){
-      var f = box.querySelector('iframe[data-src]'); if(!f) return;
-      var gate = box.querySelector('.tt-gate');
-      if (ok) { if(!f.src) f.src = f.dataset.src; if(gate) gate.remove(); }
-      else if (!gate) {
-        gate = document.createElement('div'); gate.className = 'tt-gate';
-        gate.innerHTML = '<span>Este video es de TikTok. Para verlo, acepta las cookies de videos de terceros.</span><button type="button">Aceptar y ver video</button>';
-        gate.querySelector('button').addEventListener('click', function(){ window.WH_consent && window.WH_consent.open(); });
-        box.appendChild(gate);
-      }
-    });
-  }
-  window.__whLoadVideos = loadVideos;
+  const _test = document.querySelector('.sec-test'), _vid = document.getElementById('videos');
+  if (_test && _vid) _vid.after(_test);
 
   /* ── PESTAÑAS PPF / DETAILING ── */
   const tabsRoot = document.getElementById('pdTabs');
@@ -2218,7 +2307,6 @@ setTimeout(()=>{
         p.hidden = !on; p.classList.toggle('active', on);
         if(on){
           if(animate){ p.classList.remove('entering'); void p.offsetWidth; p.classList.add('entering'); }
-          loadVideos(p);
         }
       });
     }
@@ -2228,12 +2316,6 @@ setTimeout(()=>{
     requestAnimationFrame(function(){ const a = tabsRoot.querySelector('.pd-tab.active'); if(a) moveInd(a); });
     window.addEventListener('resize', function(){ const a = tabsRoot.querySelector('.pd-tab.active'); if(a) moveInd(a); }, {passive:true});
 
-    // cargar el panel activo (PPF) cuando se acerca al viewport
-    const firstPanel = tabsRoot.querySelector('.pd-panel.active');
-    if(firstPanel && 'IntersectionObserver' in window){
-      const io = new IntersectionObserver(function(e){ if(e[0].isIntersecting){ loadVideos(firstPanel); io.disconnect(); } }, { rootMargin:'300px' });
-      io.observe(firstPanel);
-    } else { loadVideos(firstPanel); }
   }
 
   /* ── Lucecita al hacer clic en los botones flotantes ── */
@@ -2264,6 +2346,42 @@ setTimeout(()=>{
 })();
 </script>
 
+<!-- VIDEOS DEL TALLER: el reproductor de TikTok solo se carga al pulsar y con permiso -->
+<script>
+(function(){
+  var pending = null;
+  function allowed(){ return !!(window.WH_consent && window.WH_consent.has('media')); }
+  function play(card){
+    var frame = card.querySelector('.vid-frame');
+    var f = document.createElement('iframe');
+    f.src = 'https://www.tiktok.com/player/v1/' + card.dataset.video + '?autoplay=1';
+    f.allow = 'autoplay; fullscreen'; f.allowFullscreen = true;
+    f.title = card.querySelector('b').textContent;
+    frame.appendChild(f);
+    if (window.gtag) gtag('event', 'video_play', { video: f.title, servicio: card.dataset.servicio });
+  }
+  document.querySelectorAll('.vid-card').forEach(function(card){
+    card.querySelector('.vid-play').addEventListener('click', function(){
+      if (card.querySelector('iframe')) return;
+      if (allowed()) play(card);
+      else if (window.WH_consent) { pending = card; window.WH_consent.open(); }
+    });
+  });
+  window.addEventListener('wh-consent', function(e){
+    if (!e.detail.media) document.querySelectorAll('.vid-frame iframe').forEach(function(f){ f.remove(); });
+    else if (pending) play(pending);
+    pending = null;
+  });
+
+  // En pantallas anchas el primer video acompaña la portada
+  var card = document.getElementById('vidDestacado'), slot = document.getElementById('heroFeatured'), row = document.getElementById('vidRow');
+  var wide = window.matchMedia('(min-width:1100px)');
+  function place(){ if (wide.matches) slot.appendChild(card); else row.prepend(card); }
+  wide.addEventListener('change', place);
+  place();
+})();
+</script>
+
 <!-- Eventos GA4: qué miran y en qué hacen clic (sin datos personales: nunca se envían nombre ni teléfono).
      Marcar como "eventos clave" en GA4 → Administrar → Eventos: generate_lead, whatsapp_click, como_llegar. -->
 <script>
@@ -2272,14 +2390,6 @@ setTimeout(()=>{
   function on(sel, type, handler){ document.querySelectorAll(sel).forEach(function(el){ el.addEventListener(type, handler); }); }
   function sec(el){ var s = el && el.closest && el.closest('section[id], footer, .modal-overlay'); return s ? (s.id || s.className.split(' ')[0]) : 'pagina'; }
   var txt = function(el){ return (el.textContent || '').replace(/\s+/g,' ').trim().slice(0,60); };
-
-  // Videos de TikTok: se cargan solo si la persona aceptó cookies de terceros
-  window.addEventListener('wh-consent', function(e){
-    if (!e.detail || !e.detail.media) return;
-    document.querySelectorAll('.tt-embed .tt-gate').forEach(function(g){
-      var f = g.parentNode.querySelector('iframe[data-src]'); if (f && !f.src) f.src = f.dataset.src; g.remove();
-    });
-  });
 
   // WhatsApp (todos los puntos de contacto)
   on('.wa-float', 'click', function(){ ev('whatsapp_click', { origen: 'boton_flotante', seccion: sec(this) }); });
@@ -2303,8 +2413,7 @@ setTimeout(()=>{
   var nf = document.getElementById('nf-container');
   if (nf) nf.addEventListener('click', function(e){
     var card = e.target.closest('.nf-card'); if (!card) return;
-    var row = card.closest('.nf-row'), m = row && row.querySelector('.nf-model');
-    ev('ver_diseno', { modelo: m ? txt(m) : '', diseno: card.dataset.name || '' });
+    if (e.target.closest('.nf-photo')) ev('ver_diseno', { modelo: card.dataset.model || '', diseno: card.dataset.name || '' });
   });
 
   // Cotizador: apertura, servicio elegido y envío
@@ -2321,7 +2430,7 @@ setTimeout(()=>{
   }
 
   // Secciones vistas (una vez por visita) y profundidad de scroll
-  var names = { inicio:'inicio', disenos:'portafolio', ppf:'ppf_detailing', nosotros:'antes_despues', empresas:'empresas', ubicacion:'ubicacion', contacto:'contacto', faq:'preguntas_frecuentes' };
+  var names = { inicio:'inicio', videos:'videos', disenos:'portafolio', ppf:'ppf_detailing', nosotros:'antes_despues', empresas:'empresas', ubicacion:'ubicacion', contacto:'contacto', faq:'preguntas_frecuentes' };
   var seen = {};
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function(es){ es.forEach(function(en){
