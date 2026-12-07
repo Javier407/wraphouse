@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personalización de motos en Bogotá: diseño exclusivo, vinilo/wrap, PPF (Paint Protection Film), detailing y corrección de rayones para motos deportivas (GIXXER, Apache, Dominar). Estudio premium ★5.0 en Google.">
+  <meta name="description" content="Wrap, vinilo y PPF para motos en Bogotá. Diseño exclusivo, protección de pintura, detailing y corrección de rayones. ★5.0 en Google. Cotiza por WhatsApp.">
   <meta name="keywords" content="personalización de motos Bogotá, PPF motos Bogotá, vinilo para moto, wrap moto, detailing motos Bogotá, diseño de motos deportivas, corrección de rayones moto, protección de pintura moto, Paint Protection Film moto, GIXXER, Apache RTR, Dominar, Wrap House Design">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="author" content="Wrap House Design">
@@ -15,28 +15,38 @@
   <!-- Open Graph / WhatsApp / Facebook -->
   <meta property="og:type"        content="website">
   <meta property="og:url"         content="https://wraphousedesign.com/">
-  <meta property="og:title"       content="Wrap House Design — Motos Premium Bogotá">
+  <meta property="og:title"       content="Wrap y PPF para Motos en Bogotá | Wrap House Design">
+  <meta property="og:site_name"   content="Wrap House Design">
+  <meta property="og:image:alt"   content="Estudio de personalización de motos Wrap House Design en Bogotá">
   <meta property="og:description" content="Diseños exclusivos y PPF para motos deportivas en Bogotá. Personalización premium, calidad garantizada.">
   <meta property="og:image"       content="https://wraphousedesign.com/images/centro1.png">
   <meta property="og:locale"      content="es_CO">
 
   <!-- Twitter / X -->
   <meta name="twitter:card"        content="summary_large_image">
-  <meta name="twitter:title"       content="Wrap House Design — Motos Premium Bogotá">
+  <meta name="twitter:title"       content="Wrap y PPF para Motos en Bogotá | Wrap House Design">
   <meta name="twitter:description" content="Diseños exclusivos y PPF para motos deportivas en Bogotá.">
   <meta name="twitter:image"       content="https://wraphousedesign.com/images/centro1.png">
 
   <!-- SEO canónico -->
   <link rel="canonical" href="https://wraphousedesign.com/">
+  <link rel="alternate" hreflang="es-CO" href="https://wraphousedesign.com/">
+  <link rel="alternate" hreflang="x-default" href="https://wraphousedesign.com/">
 
-  <!-- Google Analytics GA4 -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SXQ5S4W9BF"></script>
+  <!-- Google Analytics GA4 + Consent Mode v2 (todo denegado hasta que la persona elige; ver consent.js) -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-SXQ5S4W9BF');
+    gtag('consent', 'default', { ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied', analytics_storage:'denied', wait_for_update:500 });
+    try { var _c = JSON.parse(localStorage.getItem('wh_consent_v1') || 'null');
+      if (_c && _c.analytics && Date.now() - _c.ts < 31536000000) gtag('consent', 'update', { analytics_storage:'granted' }); } catch(e) {}
   </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SXQ5S4W9BF"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-SXQ5S4W9BF', { allow_google_signals:false, allow_ad_personalization_signals:false });
+  </script>
+  <link rel="stylesheet" href="consent.css">
 
   <!-- Google Search Console verification -->
   <meta name="google-site-verification" content="6Kzu_VCKlf8x8DLlClZFLPFj6QeqHxXkojy9bOrnS6s">
@@ -85,7 +95,7 @@
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "5.0",
-      "reviewCount": "236"
+      "reviewCount": "287"
     },
     "sameAs": [
       "https://www.instagram.com/wraphousedesign_oficial/",
@@ -121,10 +131,10 @@
   }
   </script>
 
-  <title>Personalización de Motos en Bogotá · PPF, Vinilo y Diseño | Wrap House Design</title>
+  <title>Wrap y PPF para Motos en Bogotá | Wrap House Design</title>
 
   <!-- Preload hero image crítica -->
-  <link rel="preload" as="image" href="images/centro1.png" fetchpriority="high">
+  <link rel="preload" as="image" href="images/centro1.webp" fetchpriority="high">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -498,7 +508,7 @@
        CTA
     ============================================================ */
     .sec-cta { position:relative;padding:120px 0;overflow:hidden;text-align:center; }
-    .cta-bg { position:absolute;inset:0;background-image:url('images/despues.png');background-size:cover;background-position:center;filter:brightness(.2); }
+    .cta-bg { position:absolute;inset:0;background-image:url('images/despues.webp');background-size:cover;background-position:center;filter:brightness(.2); }
     .cta-ov { position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(85,255,102,.07) 0%,rgba(5,5,5,.85) 68%); }
     .cta-content { position:relative;z-index:2; }
     .cta-title { font-family:var(--display);font-size:clamp(46px,8.5vw,112px);line-height:.94;margin-bottom:30px; }
@@ -1019,7 +1029,7 @@
      HERO — IMAGEN
 ============================================================ -->
 <section class="hero" id="inicio">
-  <video class="hero-video" id="hero-v1" autoplay muted loop playsinline preload="auto" poster="images/centro1.png">
+  <video class="hero-video" id="hero-v1" autoplay muted loop playsinline preload="auto" poster="images/centro1.webp">
     <source src="images/newinicio.mp4" type="video/mp4">
   </video>
   <div class="hero-ov"></div>
@@ -1027,13 +1037,13 @@
   <div class="hero-ov-bot"></div>
 
   <div class="hero-content">
-    <p class="hero-eyebrow">Estudio de Diseño · Bogotá, Colombia</p>
+    <p class="hero-eyebrow">Wrap, PPF y Diseño para Motos · Bogotá, Colombia</p>
     <h1 class="hero-h1">
       <span class="h1-line"><span class="h1-word">DISEÑAMOS.</span></span>
       <span class="h1-line"><span class="h1-word">PROTEGEMOS.</span></span>
       <span class="h1-line"><span class="h1-word">TRANSFORMAMOS.</span></span>
     </h1>
-    <p class="hero-sub">Estudio de diseño especializado en personalización de motos deportivas. Diseñamos según tu gusto, con calidad premium y entrega a tiempo.</p>
+    <p class="hero-sub">Personalización de motos deportivas en Bogotá: wrap, vinilo, PPF y detailing. Diseñamos según tu gusto, con calidad premium y entrega a tiempo.</p>
     <div class="hero-btns">
       <button class="btn-primary" id="btnOpenCotiza">
         Cotiza ya
@@ -1190,11 +1200,11 @@
   <div class="ba-wrap reveal d2">
     <div class="slider-box" id="sliderBox">
       <div class="sl-after">
-        <img src="images/despues.png" alt="Después — moto con diseño premium">
+        <img src="images/despues.webp" loading="lazy" decoding="async" alt="Después — moto con diseño premium">
         <span class="sl-label after">Después</span>
       </div>
       <div class="sl-before" id="slBefore">
-        <img src="images/antes.png" alt="Antes — moto sin personalización">
+        <img src="images/antes.webp" loading="lazy" decoding="async" alt="Antes — moto sin personalización">
         <span class="sl-label before">Antes</span>
       </div>
       <div class="sl-handle" id="slHandle">
@@ -1318,7 +1328,7 @@
       <div class="g-badge-sep"></div>
       <span class="g-badge-score">5.0</span>
       <div class="g-badge-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-      <span class="g-badge-count">· 236 reseñas · Bogotá</span>
+      <span class="g-badge-count">· 287 reseñas · Bogotá</span>
     </div>
   </div>
 
@@ -1359,7 +1369,7 @@
   <!-- Números / resultados (combinados con las reseñas) -->
   <div class="container">
     <div class="stats-grid">
-      <div class="stat reveal"><div class="stat-n" data-target="236" data-suffix="">0</div><div class="stat-l">Transformaciones confirmadas</div></div>
+      <div class="stat reveal"><div class="stat-n" data-target="287" data-suffix="">0</div><div class="stat-l">Transformaciones confirmadas</div></div>
       <div class="stat reveal d1"><div class="stat-n" data-target="98" data-suffix="%">0</div><div class="stat-l">Clientes satisfechos</div></div>
       <div class="stat reveal d2"><div class="stat-n" data-target="3" data-suffix="+">0</div><div class="stat-l">Años de experiencia</div></div>
       <div class="stat reveal d3"><div class="stat-n" data-target="5" data-suffix="★">0</div><div class="stat-l">Calificación Google Maps</div></div>
@@ -1374,7 +1384,7 @@
   <div class="container">
     <div class="biz-grid">
       <div class="biz-img-wrap reveal">
-        <img class="biz-img" src="images/despues.png" alt="Moto con branding empresarial Red Bull">
+        <img class="biz-img" src="images/despues.webp" loading="lazy" decoding="async" alt="Moto con branding empresarial Red Bull">
         <div class="biz-img-ov"></div>
       </div>
       <div>
@@ -1486,6 +1496,21 @@
 </template>
 
 <!-- ============================================================
+     PREGUNTAS FRECUENTES (visibles: respaldan el FAQPage del JSON-LD)
+============================================================ -->
+<section class="sec-faq" id="faq">
+  <div class="container">
+    <h2 class="sec-title" style="text-align:center">PREGUNTAS <span style="color:var(--green)">FRECUENTES</span></h2>
+    <div class="faq-list">
+      <details><summary>¿El PPF levanta la pintura de la moto?</summary><p>No. Con una aplicación profesional y la pintura en buen estado, el PPF se retira sin dañar el acabado original de tu moto.</p></details>
+      <details><summary>¿Qué incluye el PPF completo para moto?</summary><p>Cubre las piezas más expuestas de la moto con lámina de poliuretano de alta calidad que absorbe impactos, resiste rayones y se autorrepara con el calor. Incluye garantía de 5 años.</p></details>
+      <details><summary>¿Qué son los protectores PPF?</summary><p>Son piezas puntuales de PPF para las zonas de mayor roce e impacto. Ideales si buscas protección sin cubrir toda la moto.</p></details>
+      <details><summary>¿Qué incluye el servicio de detailing para moto?</summary><p>Lavado técnico por capas, descontaminación, corrección de pintura (pulido) y protección o sellado cerámico, dejando la moto con brillo de fábrica o superior.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
      CTA FINAL
 ============================================================ -->
 <section class="sec-cta" id="contacto">
@@ -1527,8 +1552,8 @@
       <div>
         <h4 class="f-col-title">Servicios</h4>
         <ul class="f-links">
-          <li><a href="#ppf">Paint Protection Film</a></li>
-          <li><a href="#disenos">Diseños personalizados</a></li>
+          <li><a href="#ppf">PPF para motos (Paint Protection Film)</a></li>
+          <li><a href="#disenos">Wrap y vinilo para motos</a></li>
           <li><a href="#ppf">Corrección de rayones</a></li>
           <li><a href="#ppf">Detailing y pulido</a></li>
           <li><a href="#empresas">Branding empresarial</a></li>
@@ -1556,7 +1581,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p class="f-copy">© 2025 <em>Wrap House Design</em>. Todos los derechos reservados.</p>
+      <p class="f-copy">© 2026 <em>Wrap House Design</em>. Todos los derechos reservados. · <a href="privacidad.html">Política de privacidad</a> · <a href="privacidad.html#cookies" data-open-cookies>Cookies</a></p>
       <div class="f-badge"><div class="f-dot"></div> Bogotá, Colombia</div>
     </div>
   </div>
@@ -1645,7 +1670,8 @@ document.querySelectorAll('.stat-n[data-target]').forEach(el=>co.observe(el));
 
   function lbShow(i) {
     lbCur = i;
-    lbImg.src = lbData[i].src;
+    lbImg.onerror = () => { lbImg.onerror = null; lbImg.src = lbData[i].src; };
+    lbImg.src = lbData[i].src.replace(/\.png$/i, '.webp');
     lbTag.textContent   = lbData[i].tag   || '';
     lbName.textContent  = lbData[i].name  || '';
     lbPrice.textContent = ''; /* precios ocultos del catálogo — solo nombre */
@@ -1681,11 +1707,14 @@ document.querySelectorAll('.stat-n[data-target]').forEach(el=>co.observe(el));
     card.dataset.name  = d.name  || '';
     if (d.price) card.dataset.price = d.price;
     const img = document.createElement('img');
-    img.src     = d.src;
+    img.setAttribute('loading', 'lazy');
+    // miniatura WebP (scripts/optimize-images.py); si no existe, usa el PNG original
+    img.setAttribute('src', d.src.replace(/^images\//, 'images/thumbs/').replace(/\.png$/i, '.webp'));
+    img.setAttribute('onerror', 'this.onerror=null;this.src=this.parentNode.dataset.src');
+    img.decoding = 'async';
     // alt descriptivo con keywords (SEO): diseño + modelo + servicio + ciudad
     var _nm = d.name || 'personalizado';
     img.alt     = (/^dise[ñn]o/i.test(_nm) ? _nm : 'Diseño ' + _nm) + (modelLabel ? ' para ' + modelLabel : '') + ' — vinilo y personalización de motos · Wrap House Design Bogotá';
-    img.loading = 'lazy';
     const ov    = document.createElement('div');
     ov.className = 'nf-card-ov';
     const lbl   = document.createElement('div');
@@ -2152,7 +2181,22 @@ setTimeout(()=>{
   const _test = document.querySelector('.sec-test'), _hero = document.getElementById('inicio');
   if (_test && _hero) _hero.after(_test);
 
-  function loadVideos(container){ if(!container) return; container.querySelectorAll('iframe[data-src]').forEach(function(f){ if(!f.src) f.src = f.dataset.src; }); }
+  function loadVideos(container){
+    if(!container) return;
+    var ok = window.WH_consent && window.WH_consent.has('media');
+    container.querySelectorAll('.tt-embed').forEach(function(box){
+      var f = box.querySelector('iframe[data-src]'); if(!f) return;
+      var gate = box.querySelector('.tt-gate');
+      if (ok) { if(!f.src) f.src = f.dataset.src; if(gate) gate.remove(); }
+      else if (!gate) {
+        gate = document.createElement('div'); gate.className = 'tt-gate';
+        gate.innerHTML = '<span>Este video es de TikTok. Para verlo, acepta las cookies de videos de terceros.</span><button type="button">Aceptar y ver video</button>';
+        gate.querySelector('button').addEventListener('click', function(){ window.WH_consent && window.WH_consent.open(); });
+        box.appendChild(gate);
+      }
+    });
+  }
+  window.__whLoadVideos = loadVideos;
 
   /* ── PESTAÑAS PPF / DETAILING ── */
   const tabsRoot = document.getElementById('pdTabs');
@@ -2220,26 +2264,79 @@ setTimeout(()=>{
 })();
 </script>
 
-<!-- Eventos de conversión GA4 (marcar como "eventos clave" en GA4 → Administrar → Eventos) -->
+<!-- Eventos GA4: qué miran y en qué hacen clic (sin datos personales: nunca se envían nombre ni teléfono).
+     Marcar como "eventos clave" en GA4 → Administrar → Eventos: generate_lead, whatsapp_click, como_llegar. -->
 <script>
 (function(){
   function ev(name, params){ try { if (window.gtag) gtag('event', name, params || {}); } catch(e){} }
   function on(sel, type, handler){ document.querySelectorAll(sel).forEach(function(el){ el.addEventListener(type, handler); }); }
+  function sec(el){ var s = el && el.closest && el.closest('section[id], footer, .modal-overlay'); return s ? (s.id || s.className.split(' ')[0]) : 'pagina'; }
+  var txt = function(el){ return (el.textContent || '').replace(/\s+/g,' ').trim().slice(0,60); };
 
-  // Clic en botón flotante de WhatsApp (abre el chat)
-  on('.wa-float', 'click', function(){ ev('whatsapp_click', { origen: 'boton_flotante' }); });
-  // Clic en "Continuar en WhatsApp" (chat mockup)
-  on('.wa-chat-cta', 'click', function(){ ev('whatsapp_click', { origen: 'chat_cta' }); });
-  // Clic en cualquier enlace directo a wa.me (footer, CTA, etc.)
-  on('a[href*="wa.me/"]', 'click', function(){ ev('whatsapp_click', { origen: 'enlace' }); });
-  // Clic en "Cómo llegar" / Google Maps
-  on('.loc-float, a[href*="google.com/maps"]', 'click', function(){ ev('como_llegar', {}); });
-  // Cambio de pestaña de servicio (PPF / Detailing)
-  on('.pd-tab', 'click', function(){ ev('ver_servicio', { servicio: this.dataset.tab || '' }); });
-  // Envío de cotización (además del handler existente que abre WhatsApp)
-  var formCot = document.getElementById('formCotiza');
-  if (formCot) formCot.addEventListener('submit', function(){ ev('cotizacion_enviada', { metodo: 'formulario' }); });
+  // Videos de TikTok: se cargan solo si la persona aceptó cookies de terceros
+  window.addEventListener('wh-consent', function(e){
+    if (!e.detail || !e.detail.media) return;
+    document.querySelectorAll('.tt-embed .tt-gate').forEach(function(g){
+      var f = g.parentNode.querySelector('iframe[data-src]'); if (f && !f.src) f.src = f.dataset.src; g.remove();
+    });
+  });
+
+  // WhatsApp (todos los puntos de contacto)
+  on('.wa-float', 'click', function(){ ev('whatsapp_click', { origen: 'boton_flotante', seccion: sec(this) }); });
+  on('.wa-chat-cta', 'click', function(){ ev('whatsapp_click', { origen: 'chat_cta', seccion: sec(this) }); });
+  on('a[href*="wa.me/"]:not(.wa-float):not(.wa-chat-cta)', 'click', function(){ ev('whatsapp_click', { origen: 'enlace', seccion: sec(this) }); });
+  on('.wa-chip', 'click', function(){ ev('wa_chat_opcion', { opcion: txt(this) }); });
+
+  // Ubicación y redes
+  on('.loc-float, a[href*="google.com/maps"]', 'click', function(){ ev('como_llegar', { seccion: sec(this) }); });
+  on('a[href*="tiktok.com/@"]', 'click', function(){ ev('red_social_click', { red: 'tiktok', seccion: sec(this) }); });
+  on('a[href*="instagram.com"]', 'click', function(){ ev('red_social_click', { red: 'instagram', seccion: sec(this) }); });
+
+  // Servicios (PPF / Detailing)
+  on('.pd-tab', 'click', function(){ ev('ver_servicio', { servicio: this.dataset.tab || txt(this) }); });
+
+  // Galería: qué modelo filtran y qué diseño abren
+  var filter = document.getElementById('nfFilter');
+  if (filter) filter.addEventListener('click', function(e){
+    var b = e.target.closest('.nf-chip'); if (b) ev('filtro_modelo', { modelo: b.dataset.model === 'all' ? 'todos' : txt(b).replace(/\s*\d+$/, '') });
+  });
+  var nf = document.getElementById('nf-container');
+  if (nf) nf.addEventListener('click', function(e){
+    var card = e.target.closest('.nf-card'); if (!card) return;
+    var row = card.closest('.nf-row'), m = row && row.querySelector('.nf-model');
+    ev('ver_diseno', { modelo: m ? txt(m) : '', diseno: card.dataset.name || '' });
+  });
+
+  // Cotizador: apertura, servicio elegido y envío
+  on('#btnOpenCotiza', 'click', function(){ ev('abrir_cotizador', { seccion: sec(this) }); });
+  var started = false, f = document.getElementById('formCotiza');
+  if (f) {
+    f.addEventListener('focusin', function(){ if (!started) { started = true; ev('cotizador_iniciado', {}); } });
+    on('#btnWrap, #btnPPF', 'click', function(){ ev('cotizador_servicio', { servicio: this.dataset.val }); });
+    f.addEventListener('submit', function(){
+      var v = function(id){ var n = document.getElementById(id); return n ? n.value.trim() : ''; };
+      var p = { servicio: v('cq-servicio'), moto: v('cq-moto').slice(0,40), acabado: v('cq-servicio') === 'PPF' ? v('cq-acabado') : '', con_color: v('cq-color') ? 'si' : 'no', con_idea: v('cq-idea') ? 'si' : 'no' };
+      if (v('cq-nombre') && v('cq-tel')) { ev('generate_lead', p); ev('cotizacion_enviada', p); }
+    });
+  }
+
+  // Secciones vistas (una vez por visita) y profundidad de scroll
+  var names = { inicio:'inicio', disenos:'portafolio', ppf:'ppf_detailing', nosotros:'antes_despues', empresas:'empresas', ubicacion:'ubicacion', contacto:'contacto', faq:'preguntas_frecuentes' };
+  var seen = {};
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(en){
+      var id = en.target.id || en.target.className.split(' ')[0];
+      if (en.isIntersecting && !seen[id]) { seen[id] = 1; ev('seccion_vista', { seccion: names[id] || id }); io.unobserve(en.target); }
+    }); }, { threshold: 0.35 });
+    document.querySelectorAll('section[id], .sec-test, .sec-process').forEach(function(s){ io.observe(s); });
+  }
+  var marks = [25, 50, 75, 90], done = {};
+  window.addEventListener('scroll', function(){
+    var h = document.documentElement, pct = (h.scrollTop + window.innerHeight) / h.scrollHeight * 100;
+    marks.forEach(function(m){ if (pct >= m && !done[m]) { done[m] = 1; ev('scroll_profundidad', { porcentaje: m }); } });
+  }, { passive: true });
 })();
 </script>
+<script src="consent.js" defer></script>
 </body>
 </html>
