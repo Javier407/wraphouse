@@ -985,6 +985,7 @@
     .cq-error { font-size:11px; color:#ff6b6b; margin-top:5px; display:none; }
     .cq-input.invalid, .cq-textarea.invalid { border-color:#ff6b6b !important; box-shadow:0 0 0 3px rgba(255,107,107,.12) !important; }
   </style>
+  <link rel="stylesheet" href="rediseno.css">
 </head>
 <body>
 
@@ -995,6 +996,7 @@
 <!-- MOBILE MENU -->
 <div class="mobile-ov" id="mobileOv">
   <a href="#inicio"           onclick="closeMenu()">Inicio</a>
+  <a href="#videos"           onclick="closeMenu()">Videos</a>
   <a href="#disenos"          onclick="closeMenu()">Diseños</a>
   <a href="#ppf"              onclick="closeMenu()">PPF & Detailing</a>
   <a href="#empresas"         onclick="closeMenu()">Empresas</a>
@@ -1013,6 +1015,7 @@
     </a>
     <ul class="nav-links">
       <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#videos">Videos</a></li>
       <li><a href="#disenos">Diseños</a></li>
       <li><a href="#ppf">PPF & Detailing</a></li>
       <li><a href="#empresas">Empresas</a></li>
@@ -1029,32 +1032,78 @@
      HERO — IMAGEN
 ============================================================ -->
 <section class="hero" id="inicio">
-  <video class="hero-video" id="hero-v1" autoplay muted loop playsinline preload="auto" poster="images/centro1.webp">
-    <source src="images/newinicio.mp4" type="video/mp4">
-  </video>
+  <img class="hero-photo" src="images/centro1.webp" alt="" fetchpriority="high">
   <div class="hero-ov"></div>
-  <div class="hero-ov-top"></div>
-  <div class="hero-ov-bot"></div>
-
   <div class="hero-content">
-    <p class="hero-eyebrow">Wrap, PPF y Diseño para Motos · Bogotá, Colombia</p>
-    <h1 class="hero-h1">
-      <span class="h1-line"><span class="h1-word">DISEÑAMOS.</span></span>
-      <span class="h1-line"><span class="h1-word">PROTEGEMOS.</span></span>
-      <span class="h1-line"><span class="h1-word">TRANSFORMAMOS.</span></span>
-    </h1>
-    <p class="hero-sub">Personalización de motos deportivas en Bogotá: wrap, vinilo, PPF y detailing. Diseñamos según tu gusto, con calidad premium y entrega a tiempo.</p>
-    <div class="hero-btns">
-      <button class="btn-primary" id="btnOpenCotiza">
-        Cotiza ya
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </button>
+    <div>
+      <p class="hero-eyebrow">Wrap · PPF · Detailing</p>
+      <h1 class="hero-h1">Personalización de motos en Bogotá</h1>
+      <p class="hero-sub">Diseñamos y protegemos motos deportivas según tu estilo.</p>
+      <div class="hero-btns">
+        <a class="btn-secondary" href="#disenos">Ver trabajos</a>
+        <button class="btn-primary" type="button" id="btnOpenCotiza">Cotiza ya →</button>
+      </div>
     </div>
+    <a class="hero-clip" href="#clip-7662849372916288786">
+      <img src="images/ppf/ppf01.webp" alt="">
+      <span>TikTok · Protección PPF <span aria-hidden="true">▶</span></span>
+    </a>
   </div>
+</section>
 
-  <div class="scroll-hint">
-    <span>Scroll</span>
-    <div class="scroll-line"></div>
+<section class="workshop-videos" id="videos" aria-labelledby="videos-title">
+  <div class="container">
+    <div class="workshop-heading">
+      <h2 class="sec-title" id="videos-title">Videos del taller</h2>
+      <a href="https://www.tiktok.com/@wraphouse_design_oficial" target="_blank" rel="noopener">Ver perfil en TikTok ↗</a>
+    </div>
+    <div class="workshop-rail" tabindex="0" aria-label="Clips del taller">
+      <article class="workshop-clip" id="clip-7662849372916288786" data-clip="7662849372916288786">
+        <div class="workshop-frame">
+          <button class="workshop-play" type="button" aria-label="Reproducir Protección PPF">
+            <img src="images/ppf/ppf01.webp" alt="" loading="lazy">
+            <span aria-hidden="true">▶</span>
+            <strong aria-hidden="true">TikTok</strong>
+          </button>
+        </div>
+        <h3>Protección PPF</h3>
+        <a href="https://www.tiktok.com/@wraphouse_design_oficial/video/7662849372916288786" target="_blank" rel="noopener" aria-label="Ver Protección PPF en TikTok">Ver en TikTok ↗</a>
+      </article>
+      <article class="workshop-clip" id="clip-7626856388559408391" data-clip="7626856388559408391">
+        <div class="workshop-frame">
+          <button class="workshop-play" type="button" aria-label="Reproducir Instalación de PPF">
+            <img src="images/ppf/ppf02.webp" alt="" loading="lazy">
+            <span aria-hidden="true">▶</span>
+            <strong aria-hidden="true">TikTok</strong>
+          </button>
+        </div>
+        <h3>Instalación de PPF</h3>
+        <a href="https://www.tiktok.com/@wraphouse_design_oficial/video/7626856388559408391" target="_blank" rel="noopener" aria-label="Ver Instalación de PPF en TikTok">Ver en TikTok ↗</a>
+      </article>
+      <article class="workshop-clip" id="clip-7649485563631783176" data-clip="7649485563631783176">
+        <div class="workshop-frame">
+          <button class="workshop-play" type="button" aria-label="Reproducir Detailing de moto">
+            <img src="images/centro2.webp" alt="" loading="lazy">
+            <span aria-hidden="true">▶</span>
+            <strong aria-hidden="true">TikTok</strong>
+          </button>
+        </div>
+        <h3>Detailing de moto</h3>
+        <a href="https://www.tiktok.com/@wraphouse_design_oficial/video/7649485563631783176" target="_blank" rel="noopener" aria-label="Ver Detailing de moto en TikTok">Ver en TikTok ↗</a>
+      </article>
+      <article class="workshop-clip" id="clip-7646510911741775122" data-clip="7646510911741775122">
+        <div class="workshop-frame">
+          <button class="workshop-play" type="button" aria-label="Reproducir Detailing y acabado">
+            <img src="images/despues.webp" alt="" loading="lazy">
+            <span aria-hidden="true">▶</span>
+            <strong aria-hidden="true">TikTok</strong>
+          </button>
+        </div>
+        <h3>Detailing y acabado</h3>
+        <a href="https://www.tiktok.com/@wraphouse_design_oficial/video/7646510911741775122" target="_blank" rel="noopener" aria-label="Ver Detailing y acabado en TikTok">Ver en TikTok ↗</a>
+      </article>
+    </div>
+    <p class="workshop-status" id="workshopStatus" role="status"></p>
   </div>
 </section>
 
@@ -1076,6 +1125,7 @@
     <p class="lb-info-tag" id="lbTag"></p>
     <p class="lb-info-name" id="lbName"></p>
     <p class="lb-info-price" id="lbPrice"></p>
+    <button class="btn-primary lb-quote" id="lbQuote" type="button">Cotizar este diseño</button>
   </div>
 </div>
 
@@ -1083,7 +1133,7 @@
   <div class="container">
     <div class="sec-header">
       <p class="tag reveal">Galería de diseños</p>
-      <h2 class="sec-title reveal d1">NUESTRO<br><span style="color:var(--green)">PORTAFOLIO</span></h2>
+      <h2 class="sec-title reveal d1">Trabajos del taller</h2>
       <p class="sec-sub reveal d2" id="nf-subtitle">Cargando portafolio…</p>
     </div>
   </div>
@@ -1091,7 +1141,7 @@
   <!-- Chips de filtro por modelo (se llenan desde designs.json) -->
   <div class="nf-filter reveal d2" id="nfFilter"></div>
 
-  <!-- Carruseles generados dinámicamente desde designs.json -->
+  <!-- Diseños generados a partir de designs.json -->
   <div id="nf-container">
     <!-- skeleton mientras carga -->
     <div class="nf-skeleton">
@@ -1099,8 +1149,33 @@
       <div class="nf-sk-rail"><div class="nf-sk-card"></div><div class="nf-sk-card"></div><div class="nf-sk-card"></div><div class="nf-sk-card"></div><div class="nf-sk-card"></div></div>
     </div>
   </div>
+  <div class="container portfolio-more"><button class="btn-secondary" id="portfolioMore" type="button" hidden>Ver todos los diseños</button></div>
+</section>
 
-
+<section class="sec-ba" id="nosotros">
+  <div class="container" style="text-align:center">
+    <p class="tag reveal" style="justify-content:center">La transformación</p>
+    <h2 class="sec-title reveal d1" style="text-align:center">ANTES <span style="color:var(--green)">&</span> DESPUÉS</h2>
+    <p class="sec-sub reveal d2" style="margin:14px auto 0;text-align:center">Resultados reales de nuestro estudio. 5 estrellas en Google Maps avalan cada trabajo. Desliza para ver la transformación.</p>
+  </div>
+  <div class="ba-wrap reveal d2">
+    <div class="slider-box" id="sliderBox">
+      <div class="sl-after">
+        <img src="images/despues.webp" loading="lazy" decoding="async" alt="Después — moto con diseño premium">
+        <span class="sl-label after">Después</span>
+      </div>
+      <div class="sl-before" id="slBefore">
+        <img src="images/antes.webp" loading="lazy" decoding="async" alt="Antes — moto sin personalización">
+        <span class="sl-label before">Antes</span>
+      </div>
+      <div class="sl-handle" id="slHandle">
+        <div class="sl-knob">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.5"><path d="M21 12H3M3 12l4-4M3 12l4 4M21 12l-4-4M21 12l-4 4"/></svg>
+        </div>
+      </div>
+    </div>
+    <p class="ba-hint">← Desliza para comparar →</p>
+  </div>
 </section>
 
 <!-- ============================================================
@@ -1151,8 +1226,8 @@
             </ol>
           </div>
           <div class="pd-videos" data-videos="ppf">
-            <figure class="tt-frame"><div class="tt-embed"><span class="tt-skel">TikTok</span><iframe data-src="https://www.tiktok.com/player/v1/7662849372916288786" loading="lazy" allow="autoplay;fullscreen" allowfullscreen title="PPF — Wrap House Design"></iframe></div></figure>
-            <figure class="tt-frame"><div class="tt-embed"><span class="tt-skel">TikTok</span><iframe data-src="https://www.tiktok.com/player/v1/7626856388559408391" loading="lazy" allow="autoplay;fullscreen" allowfullscreen title="PPF — Wrap House Design"></iframe></div></figure>
+            <a class="workshop-inline" href="#clip-7662849372916288786">Ver video del taller ↑</a>
+            <a class="workshop-inline" href="#clip-7626856388559408391">Ver video del taller ↑</a>
           </div>
         </div>
 
@@ -1178,8 +1253,8 @@
             </div>
           </div>
           <div class="pd-videos" data-videos="detailing">
-            <figure class="tt-frame"><div class="tt-embed"><span class="tt-skel">TikTok</span><iframe data-src="https://www.tiktok.com/player/v1/7649485563631783176" loading="lazy" allow="autoplay;fullscreen" allowfullscreen title="Detailing — Wrap House Design"></iframe></div></figure>
-            <figure class="tt-frame"><div class="tt-embed"><span class="tt-skel">TikTok</span><iframe data-src="https://www.tiktok.com/player/v1/7646510911741775122" loading="lazy" allow="autoplay;fullscreen" allowfullscreen title="Detailing — Wrap House Design"></iframe></div></figure>
+            <a class="workshop-inline" href="#clip-7649485563631783176">Ver video del taller ↑</a>
+            <a class="workshop-inline" href="#clip-7646510911741775122">Ver video del taller ↑</a>
           </div>
         </div>
       </div>
@@ -1191,31 +1266,7 @@
 <!-- ============================================================
      ANTES / DESPUÉS
 ============================================================ -->
-<section class="sec-ba" id="nosotros">
-  <div class="container" style="text-align:center">
-    <p class="tag reveal" style="justify-content:center">La transformación</p>
-    <h2 class="sec-title reveal d1" style="text-align:center">ANTES <span style="color:var(--green)">&</span> DESPUÉS</h2>
-    <p class="sec-sub reveal d2" style="margin:14px auto 0;text-align:center">Resultados reales de nuestro estudio. 5 estrellas en Google Maps avalan cada trabajo. Desliza para ver la transformación.</p>
-  </div>
-  <div class="ba-wrap reveal d2">
-    <div class="slider-box" id="sliderBox">
-      <div class="sl-after">
-        <img src="images/despues.webp" loading="lazy" decoding="async" alt="Después — moto con diseño premium">
-        <span class="sl-label after">Después</span>
-      </div>
-      <div class="sl-before" id="slBefore">
-        <img src="images/antes.webp" loading="lazy" decoding="async" alt="Antes — moto sin personalización">
-        <span class="sl-label before">Antes</span>
-      </div>
-      <div class="sl-handle" id="slHandle">
-        <div class="sl-knob">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.5"><path d="M21 12H3M3 12l4-4M3 12l4 4M21 12l-4-4M21 12l-4 4"/></svg>
-        </div>
-      </div>
-    </div>
-    <p class="ba-hint">← Desliza para comparar →</p>
-  </div>
-</section>
+
 
 <!-- ============================================================
      PROCESO
@@ -1625,40 +1676,10 @@ const co=new IntersectionObserver(es=>{
 document.querySelectorAll('.stat-n[data-target]').forEach(el=>co.observe(el));
 
 
-/* HERO VIDEO — un solo elemento con loop nativo (menos ancho de banda; si el
-   video falla, queda el poster de respaldo). Reintenta reproducir si el navegador
-   pausó por un fallo de red transitorio. */
-(function(){
-  const v = document.getElementById('hero-v1');
-  if(!v) return;
-  const tryPlay = () => { const p = v.play(); if(p && p.catch) p.catch(()=>{}); };
-  v.addEventListener('canplay', tryPlay);
-  v.addEventListener('error', ()=> setTimeout(()=>{ try{ v.load(); tryPlay(); }catch(e){} }, 4000));
-})();
-
 /* ═══════════════════════════════════════════════════════════
    CARRUSELES DINÁMICOS — Lee designs.json, renderiza todo
 ═══════════════════════════════════════════════════════════ */
 (function() {
-
-  /* ── Reveal observer (reutilizable para elementos nuevos) ── */
-  const revealObs = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); revealObs.unobserve(e.target); } });
-  }, { threshold: 0.08 });
-
-  function observeReveal(root) {
-    root.querySelectorAll('.reveal:not(.on)').forEach(el => revealObs.observe(el));
-  }
-
-  /* ── Rails: delegación de eventos (funciona con DOM dinámico) ── */
-  document.getElementById('nf-container').addEventListener('click', e => {
-    const btn = e.target.closest('.nf-btn');
-    if (!btn) return;
-    const rail = document.getElementById(btn.dataset.rail);
-    if (!rail) return;
-    const step = rail.clientWidth * 0.75;
-    rail.scrollBy({ left: btn.classList.contains('nf-prev') ? -step : step, behavior: 'smooth' });
-  });
 
   /* ── Lightbox ── */
   const lb    = document.getElementById('lightbox');
@@ -1680,6 +1701,14 @@ document.querySelectorAll('.stat-n[data-target]').forEach(el=>co.observe(el));
   function lbClose()  { lb.classList.remove('open'); document.body.style.overflow = ''; }
 
   document.getElementById('lbClose').addEventListener('click', lbClose);
+  document.getElementById('lbQuote').addEventListener('click', () => {
+    const design = lbData[lbCur];
+    document.getElementById('cq-moto').value = design.model;
+    document.getElementById('cq-idea').value = design.name;
+    document.getElementById('btnWrap').click();
+    lbClose();
+    document.getElementById('btnOpenCotiza').click();
+  });
   document.getElementById('lbPrev').addEventListener('click', () => lbOpen((lbCur - 1 + lbData.length) % lbData.length));
   document.getElementById('lbNext').addEventListener('click', () => lbOpen((lbCur + 1) % lbData.length));
   lb.addEventListener('click', e => { if (e.target === lb) lbClose(); });
@@ -1700,7 +1729,8 @@ document.querySelectorAll('.stat-n[data-target]').forEach(el=>co.observe(el));
 
   /* ── Construir card de forma segura (sin XSS) ── */
   function buildCard(d, modelLabel) {
-    const card = document.createElement('div');
+    const card = document.createElement('button');
+    card.type = 'button';
     card.className = 'nf-card';
     card.dataset.src   = d.src;
     card.dataset.tag   = d.tag   || '';
@@ -1715,76 +1745,63 @@ document.querySelectorAll('.stat-n[data-target]').forEach(el=>co.observe(el));
     // alt descriptivo con keywords (SEO): diseño + modelo + servicio + ciudad
     var _nm = d.name || 'personalizado';
     img.alt     = (/^dise[ñn]o/i.test(_nm) ? _nm : 'Diseño ' + _nm) + (modelLabel ? ' para ' + modelLabel : '') + ' — vinilo y personalización de motos · Wrap House Design Bogotá';
-    const ov    = document.createElement('div');
-    ov.className = 'nf-card-ov';
-    const lbl   = document.createElement('div');
+    const lbl   = document.createElement('span');
     lbl.className = 'nf-card-label';
-    const nm    = document.createElement('p');
+    const nm    = document.createElement('span');
     nm.className = 'nf-card-name';
     nm.textContent = d.name || '';
-    lbl.appendChild(nm);
-    card.append(img, ov, lbl);
+    const model = document.createElement('span');
+    model.className = 'portfolio-model';
+    model.textContent = modelLabel;
+    card.dataset.modelLabel = modelLabel;
+    lbl.append(nm, model);
+    card.append(img, lbl);
     return card.outerHTML;
   }
 
-  /* ── Construir HTML de una fila ── */
-  const delays = ['', 'd1', 'd2', 'd3', 'd4'];
-  function buildRow(model, idx) {
-    const delay = delays[idx % delays.length];
-    return `<div class="nf-row reveal ${delay}" data-model="${idx}">` +
-      `<div class="nf-row-head container">` +
-        `<span class="nf-model">${model.label}</span>` +
-        `<span class="nf-badge">${model.designs.length} diseño${model.designs.length !== 1 ? 's' : ''}</span>` +
-      `</div>` +
-      `<div class="nf-rail-wrap">` +
-        `<button class="nf-btn nf-prev" data-rail="rail${idx}">&#8592;</button>` +
-        `<div class="nf-rail" id="rail${idx}">` +
-          model.designs.map(d => buildCard(d, model.label)).join('') +
-        `</div>` +
-        `<button class="nf-btn nf-next" data-rail="rail${idx}">&#8594;</button>` +
-      `</div>` +
-    `</div>`;
-  }
-
-  /* ── Carga principal ── */
-  async function loadCarousels() {
+  async function loadPortfolio() {
     const container = document.getElementById('nf-container');
-    const subtitle  = document.getElementById('nf-subtitle');
+    const subtitle = document.getElementById('nf-subtitle');
+    const filter = document.getElementById('nfFilter');
+    const more = document.getElementById('portfolioMore');
 
     try {
       const res = await fetch('designs.json');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
+      const entries = data.models.flatMap((model, index) =>
+        model.designs.map(design => ({ design, model, index }))
+      );
+      const render = (model = 'all', limit = 6) => {
+        const matches = entries.filter(entry => model === 'all' || String(entry.index) === model);
+        container.innerHTML = matches.slice(0, limit).map(
+          entry => buildCard(entry.design, entry.model.label)
+        ).join('');
+        more.hidden = matches.length <= limit;
+      };
 
-      /* Construir todos los modelos en un solo innerHTML (más rápido que múltiples appendChild) */
-      container.innerHTML = data.models.map((m, i) => buildRow(m, i)).join('');
-
-      /* Chips de filtro por modelo */
-      const filter = document.getElementById('nfFilter');
-      if (filter) {
-        const total = data.models.reduce((n, m) => n + m.designs.length, 0);
-        filter.innerHTML = `<button class="nf-chip active" data-model="all">Todos <em>${total}</em></button>` +
-          data.models.map((m, i) => `<button class="nf-chip" data-model="${i}">${m.label}</button>`).join('');
-        filter.addEventListener('click', e => {
-          const b = e.target.closest('.nf-chip'); if (!b) return;
-          filter.querySelectorAll('.nf-chip').forEach(c => c.classList.remove('active'));
-          b.classList.add('active');
-          const val = b.dataset.model;
-          container.querySelectorAll('.nf-row').forEach(r => {
-            r.style.display = (val === 'all' || r.dataset.model === val) ? '' : 'none';
-          });
+      filter.innerHTML = `<button class="nf-chip active" aria-pressed="true" data-model="all">Todos <em>${entries.length}</em></button>` +
+        data.models.map((m, i) => `<button class="nf-chip" aria-pressed="false" data-model="${i}">${m.label}</button>`).join('');
+      filter.addEventListener('click', event => {
+        const selected = event.target.closest('.nf-chip');
+        if (!selected) return;
+        filter.querySelectorAll('.nf-chip').forEach(chip => {
+          chip.classList.toggle('active', chip === selected);
+          chip.setAttribute('aria-pressed', String(chip === selected));
         });
-      }
+        render(selected.dataset.model, selected.dataset.model === 'all' ? 6 : Infinity);
+      });
+      more.addEventListener('click', () => {
+        render('all', Infinity);
+        container.querySelectorAll('.nf-card')[6]?.focus();
+      });
+      render();
 
       /* Actualizar subtítulo con modelos reales */
-      const names = data.models.map(m => m.label).join(' · ');
-      if (subtitle) subtitle.textContent = names + ' — Clic en cualquier diseño para verlo completo.';
+      if (subtitle) subtitle.textContent = 'Elige el modelo de tu moto y abre un diseño para verlo en detalle.';
 
       /* Alimentar lightbox con todos los diseños de todos los modelos */
-      lbData = data.models.flatMap(m => m.designs.map(d => ({ src: d.src, tag: d.tag, name: d.name, price: d.price || '' })));
-
-      /* Activar reveal para los nuevos elementos */
-      observeReveal(container);
+      lbData = data.models.flatMap(m => m.designs.map(d => ({ src: d.src, tag: d.tag, name: d.name, model: m.label, price: d.price || '' })));
 
     } catch (err) {
       console.error('[WrapHouse] designs.json no cargó:', err);
@@ -1792,7 +1809,7 @@ document.querySelectorAll('.stat-n[data-target]').forEach(el=>co.observe(el));
     }
   }
 
-  loadCarousels();
+  loadPortfolio();
 
 })();
 
@@ -2000,7 +2017,11 @@ setTimeout(()=>{
   const form      = document.getElementById('formCotiza');
 
   // Abrir / cerrar
-  function openModal() { overlay.classList.add('open'); document.body.style.overflow='hidden'; }
+  function openModal() {
+    overlay.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    btnClose.focus({ preventScroll: true });
+  }
   function closeModal() { overlay.classList.remove('open'); document.body.style.overflow=''; }
 
   btnOpen.addEventListener('click', openModal);
@@ -2177,26 +2198,6 @@ setTimeout(()=>{
 <!-- PESTAÑAS PPF/DETAILING · LUZ DE BOTONES · SCROLLSPY NAV -->
 <script>
 (function(){
-  /* Subir la sección de reseñas + números ("Resultados reales") justo debajo del hero */
-  const _test = document.querySelector('.sec-test'), _hero = document.getElementById('inicio');
-  if (_test && _hero) _hero.after(_test);
-
-  function loadVideos(container){
-    if(!container) return;
-    var ok = window.WH_consent && window.WH_consent.has('media');
-    container.querySelectorAll('.tt-embed').forEach(function(box){
-      var f = box.querySelector('iframe[data-src]'); if(!f) return;
-      var gate = box.querySelector('.tt-gate');
-      if (ok) { if(!f.src) f.src = f.dataset.src; if(gate) gate.remove(); }
-      else if (!gate) {
-        gate = document.createElement('div'); gate.className = 'tt-gate';
-        gate.innerHTML = '<span>Este video es de TikTok. Para verlo, acepta las cookies de videos de terceros.</span><button type="button">Aceptar y ver video</button>';
-        gate.querySelector('button').addEventListener('click', function(){ window.WH_consent && window.WH_consent.open(); });
-        box.appendChild(gate);
-      }
-    });
-  }
-  window.__whLoadVideos = loadVideos;
 
   /* ── PESTAÑAS PPF / DETAILING ── */
   const tabsRoot = document.getElementById('pdTabs');
@@ -2218,7 +2219,6 @@ setTimeout(()=>{
         p.hidden = !on; p.classList.toggle('active', on);
         if(on){
           if(animate){ p.classList.remove('entering'); void p.offsetWidth; p.classList.add('entering'); }
-          loadVideos(p);
         }
       });
     }
@@ -2228,12 +2228,6 @@ setTimeout(()=>{
     requestAnimationFrame(function(){ const a = tabsRoot.querySelector('.pd-tab.active'); if(a) moveInd(a); });
     window.addEventListener('resize', function(){ const a = tabsRoot.querySelector('.pd-tab.active'); if(a) moveInd(a); }, {passive:true});
 
-    // cargar el panel activo (PPF) cuando se acerca al viewport
-    const firstPanel = tabsRoot.querySelector('.pd-panel.active');
-    if(firstPanel && 'IntersectionObserver' in window){
-      const io = new IntersectionObserver(function(e){ if(e[0].isIntersecting){ loadVideos(firstPanel); io.disconnect(); } }, { rootMargin:'300px' });
-      io.observe(firstPanel);
-    } else { loadVideos(firstPanel); }
   }
 
   /* ── Lucecita al hacer clic en los botones flotantes ── */
@@ -2273,13 +2267,6 @@ setTimeout(()=>{
   function sec(el){ var s = el && el.closest && el.closest('section[id], footer, .modal-overlay'); return s ? (s.id || s.className.split(' ')[0]) : 'pagina'; }
   var txt = function(el){ return (el.textContent || '').replace(/\s+/g,' ').trim().slice(0,60); };
 
-  // Videos de TikTok: se cargan solo si la persona aceptó cookies de terceros
-  window.addEventListener('wh-consent', function(e){
-    if (!e.detail || !e.detail.media) return;
-    document.querySelectorAll('.tt-embed .tt-gate').forEach(function(g){
-      var f = g.parentNode.querySelector('iframe[data-src]'); if (f && !f.src) f.src = f.dataset.src; g.remove();
-    });
-  });
 
   // WhatsApp (todos los puntos de contacto)
   on('.wa-float', 'click', function(){ ev('whatsapp_click', { origen: 'boton_flotante', seccion: sec(this) }); });
@@ -2303,8 +2290,7 @@ setTimeout(()=>{
   var nf = document.getElementById('nf-container');
   if (nf) nf.addEventListener('click', function(e){
     var card = e.target.closest('.nf-card'); if (!card) return;
-    var row = card.closest('.nf-row'), m = row && row.querySelector('.nf-model');
-    ev('ver_diseno', { modelo: m ? txt(m) : '', diseno: card.dataset.name || '' });
+    ev('ver_diseno', { modelo: card.dataset.modelLabel || '', diseno: card.dataset.name || '' });
   });
 
   // Cotizador: apertura, servicio elegido y envío
@@ -2338,5 +2324,6 @@ setTimeout(()=>{
 })();
 </script>
 <script src="consent.js" defer></script>
+<script src="videos-taller.js" defer></script>
 </body>
 </html>
