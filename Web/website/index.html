@@ -977,7 +977,7 @@
     .vid-head { display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:26px; }
     .vid-head h2 { font-family:var(--display);font-weight:800;font-size:clamp(30px,4vw,46px);line-height:1;text-transform:uppercase; }
     .vid-head a { color:var(--green);font-size:13px;font-weight:600; }
-    .vid-row { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px; }
+    .vid-row { display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px; }
     .vid-card { margin:0;background:var(--carbon);border:1px solid var(--w10);border-radius:16px;padding:10px;display:flex;flex-direction:column;gap:8px;scroll-snap-align:start; }
     .vid-frame { position:relative;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:#000; }
     .vid-frame img,.vid-frame iframe { position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0; }
@@ -989,7 +989,7 @@
     .vid-card b { font-size:13.5px;font-weight:600;color:var(--white); }
     .vid-card figcaption a { font-size:12px;color:rgba(245,245,245,.6);text-decoration:underline; }
     .vid-card figcaption a:hover { color:var(--green); }
-    @media (min-width:1024px) { .vid-row { grid-template-columns:repeat(3,minmax(0,270px));justify-content:center; } }
+    @media (min-width:1024px) { .vid-row { grid-template-columns:repeat(5,minmax(0,1fr)); } }
     @media (max-width:1023px) {
       .vid-row { display:flex;overflow-x:auto;gap:14px;scroll-snap-type:x mandatory;padding-bottom:10px; }
       .vid-card { flex:0 0 min(38%,270px); }
@@ -1048,9 +1048,39 @@
     .nav-links a, .logo-text { white-space:nowrap; }
     @media (min-width:1024px) and (max-width:1279px) { .nav-links { gap:16px; } .nav-links a { letter-spacing:1px; } .btn-nav { padding:9px 14px!important; } }
     @media (min-width:1024px) and (max-width:1279px) { .hero-content { grid-template-columns:1fr 240px; } .hero-featured { width:240px; } }
+    /* ════ ANIMACIONES: entrada al scroll, inclinación 3D y profundidad ════ */
+    .vid-views { position:absolute;top:10px;left:10px;z-index:2;background:rgba(11,12,14,.72);backdrop-filter:blur(6px);color:var(--white);font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:100px;pointer-events:none; }
+    .anim { opacity:0;transform:translate3d(0,42px,0);transition:opacity .7s var(--ease-out),transform .9s var(--ease-out);transition-delay:calc(var(--i,0) * 75ms); }
+    .anim[data-anim="zoom"] { transform:scale(.93); }
+    .anim[data-anim="tilt"] { transform:perspective(900px) rotateX(16deg) translate3d(0,56px,0);transform-origin:50% 100%; }
+    .anim[data-anim="left"] { transform:translate3d(-36px,0,0); }
+    .anim.on { opacity:1;transform:none; }
+    .anim.done { transition:transform .18s ease-out,background-color .25s,border-color .25s;transition-delay:0s; }
+    .tilt { position:relative;transform-style:preserve-3d; }
+    .tilt.done { transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)); }
+    .tilt::after { content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;
+      background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(85,255,102,.13),transparent 65%);z-index:3; }
+    .tilt.hot::after { opacity:1; }
+    .tilt.hot { border-color:rgba(85,255,102,.35)!important; }
+    .hero-video { transform:translate3d(0,var(--py,0px),0) scaleX(-1); will-change:transform; }
+    .hero-featured { transform:translate3d(0,var(--fy,0px),0); }
+    #scrollProg { position:fixed;top:0;left:0;right:0;height:2px;background:var(--green);transform-origin:0 50%;transform:scaleX(0);z-index:1001;pointer-events:none; }
+    .pd-steps li { position:relative;transition:opacity .4s,transform .4s; }
+    .pd-steps.track li { opacity:.45; }
+    .pd-steps.track li.act { opacity:1;transform:translateX(4px); }
+    .nf-chip { transition:background-color .25s,color .25s,border-color .25s,transform .2s; }
+    .nf-chip:active { transform:scale(.95); }
+    @media (prefers-reduced-motion: reduce) {
+      .anim,.anim[data-anim] { opacity:1!important;transform:none!important;transition:none!important; }
+      .tilt.done,.hero-featured { transform:none!important; }
+      .hero-video { transform:scaleX(-1)!important; }
+      .pd-steps.track li { opacity:1;transform:none; }
+      #scrollProg { display:none; }
+    }
   </style>
 </head>
 <body>
+<div id="scrollProg" aria-hidden="true"></div>
 
 <!-- CURSOR -->
 <div id="cur"></div>
@@ -1136,33 +1166,54 @@
       <a href="https://www.tiktok.com/@wraphouse_design_oficial" target="_blank" rel="noopener">Más en TikTok →</a>
     </div>
     <div class="vid-row" id="vidRow">
-      <figure class="vid-card" id="vidDestacado" data-video="7662849372916288786" data-servicio="PPF">
+      <!-- Ordenados por vistas en TikTok (revisado el 2026-12-10) -->
+      <figure class="vid-card" id="vidDestacado" data-video="7597553676047093000" data-servicio="PPF">
         <div class="vid-frame">
           <img src="images/thumbs/ppf/ppf02.webp" alt="Instalación de PPF — Wrap House Design" loading="lazy" decoding="async">
+          <span class="vid-views">🔥 1.2M vistas</span>
           <button type="button" class="vid-play" aria-label="Reproducir: Instalación de PPF"><i></i></button>
         </div>
-        <figcaption><b>Instalación de PPF</b><a href="https://www.tiktok.com/@wraphouse_design_oficial/video/7662849372916288786" target="_blank" rel="noopener">Ver en TikTok</a></figcaption>
+        <figcaption><b>Instalación de PPF</b><a href="https://www.tiktok.com/@wraphouse_design_oficial/video/7597553676047093000" target="_blank" rel="noopener">Ver en TikTok</a></figcaption>
       </figure>
-      <figure class="vid-card" data-video="7626856388559408391" data-servicio="PPF">
+      <figure class="vid-card" data-video="7531396701345697029" data-servicio="Wrap">
         <div class="vid-frame">
-          <img src="images/thumbs/ppf/ppf04.webp" alt="Protección PPF en el taller — Wrap House Design" loading="lazy" decoding="async">
-          <button type="button" class="vid-play" aria-label="Reproducir: Protección PPF en el taller"><i></i></button>
+          <img src="images/thumbs/gixxer-sf/sf01.webp" alt="Gixxer SF diseño Tron — Wrap House Design" loading="lazy" decoding="async">
+          <span class="vid-views">🔥 507K vistas</span>
+          <button type="button" class="vid-play" aria-label="Reproducir: Gixxer SF diseño Tron"><i></i></button>
         </div>
-        <figcaption><b>Protección PPF en el taller</b><a href="https://www.tiktok.com/@wraphouse_design_oficial/video/7626856388559408391" target="_blank" rel="noopener">Ver en TikTok</a></figcaption>
+        <figcaption><b>Gixxer SF diseño Tron</b><a href="https://www.tiktok.com/@wraphouse_design_oficial/video/7531396701345697029" target="_blank" rel="noopener">Ver en TikTok</a></figcaption>
       </figure>
-      <figure class="vid-card" data-video="7649485563631783176" data-servicio="Detailing">
+      <figure class="vid-card" data-video="7479179720333085957" data-servicio="Wrap">
         <div class="vid-frame">
-          <img src="images/thumbs/ppf/ppf01.webp" alt="Detailing y brillo — Wrap House Design" loading="lazy" decoding="async">
-          <button type="button" class="vid-play" aria-label="Reproducir: Detailing y brillo"><i></i></button>
+          <img src="images/thumbs/centro2.webp" alt="Wrap para carros: VW Golf GTI — Wrap House Design" loading="lazy" decoding="async">
+          <span class="vid-views">🔥 1.5M vistas</span>
+          <button type="button" class="vid-play" aria-label="Reproducir: Wrap para carros: VW Golf GTI"><i></i></button>
         </div>
-        <figcaption><b>Detailing y brillo</b><a href="https://www.tiktok.com/@wraphouse_design_oficial/video/7649485563631783176" target="_blank" rel="noopener">Ver en TikTok</a></figcaption>
+        <figcaption><b>Wrap para carros: VW Golf GTI</b><a href="https://www.tiktok.com/@wraphouse_design_oficial/video/7479179720333085957" target="_blank" rel="noopener">Ver en TikTok</a></figcaption>
       </figure>
-      <figure class="vid-card" data-video="7646510911741775122" data-servicio="Detailing">
+      <figure class="vid-card" data-video="7704819858525179144" data-servicio="Wrap">
         <div class="vid-frame">
-          <img src="images/thumbs/ppf/ppf05.webp" alt="Detailing en el taller — Wrap House Design" loading="lazy" decoding="async">
-          <button type="button" class="vid-play" aria-label="Reproducir: Detailing en el taller"><i></i></button>
+          <img src="images/thumbs/despues.webp" alt="Yamaha FZ 2.0 personalizada — Wrap House Design" loading="lazy" decoding="async">
+          <span class="vid-views">🔥 34.8K vistas</span>
+          <button type="button" class="vid-play" aria-label="Reproducir: Yamaha FZ 2.0 personalizada"><i></i></button>
         </div>
-        <figcaption><b>Detailing en el taller</b><a href="https://www.tiktok.com/@wraphouse_design_oficial/video/7646510911741775122" target="_blank" rel="noopener">Ver en TikTok</a></figcaption>
+        <figcaption><b>Yamaha FZ 2.0 personalizada</b><a href="https://www.tiktok.com/@wraphouse_design_oficial/video/7704819858525179144" target="_blank" rel="noopener">Ver en TikTok</a></figcaption>
+      </figure>
+      <figure class="vid-card" data-video="7712194482720001287" data-servicio="PPF">
+        <div class="vid-frame">
+          <img src="images/thumbs/ppf/ppf04.webp" alt="Gixxer: PPF y corrección de pintura — Wrap House Design" loading="lazy" decoding="async">
+          <span class="vid-views">🔥 17.1K vistas</span>
+          <button type="button" class="vid-play" aria-label="Reproducir: Gixxer: PPF y corrección de pintura"><i></i></button>
+        </div>
+        <figcaption><b>Gixxer: PPF y corrección de pintura</b><a href="https://www.tiktok.com/@wraphouse_design_oficial/video/7712194482720001287" target="_blank" rel="noopener">Ver en TikTok</a></figcaption>
+      </figure>
+      <figure class="vid-card" data-video="7705131857410575623" data-servicio="Wrap">
+        <div class="vid-frame">
+          <img src="images/thumbs/gixxer-naked/gn03.webp" alt="GSX-R150 personalizada — Wrap House Design" loading="lazy" decoding="async">
+          <span class="vid-views">🔥 13.3K vistas</span>
+          <button type="button" class="vid-play" aria-label="Reproducir: GSX-R150 personalizada"><i></i></button>
+        </div>
+        <figcaption><b>GSX-R150 personalizada</b><a href="https://www.tiktok.com/@wraphouse_design_oficial/video/7705131857410575623" target="_blank" rel="noopener">Ver en TikTok</a></figcaption>
       </figure>
     </div>
   </div>
@@ -2367,7 +2418,7 @@ setTimeout(()=>{
     f.allow = 'autoplay; fullscreen'; f.allowFullscreen = true;
     f.title = card.querySelector('b').textContent;
     frame.appendChild(f);
-    if (window.gtag) gtag('event', 'video_play', { video: f.title, servicio: card.dataset.servicio });
+    if (window.gtag) gtag('event', 'video_play', { video: f.title, video_id: card.dataset.video, servicio: card.dataset.servicio });
   }
   document.querySelectorAll('.vid-card').forEach(function(card){
     card.querySelector('.vid-play').addEventListener('click', function(){
@@ -2388,6 +2439,120 @@ setTimeout(()=>{
   function place(){ if (wide.matches) slot.appendChild(card); else row.prepend(card); }
   wide.addEventListener('change', place);
   place();
+})();
+</script>
+
+<!-- ANIMACIONES: tarjetas que entran al hacer scroll, inclinación 3D con el ratón y profundidad.
+     Solo transform/opacity; sin librerías; respeta "reducir movimiento". -->
+<script>
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var desk = matchMedia('(min-width:1024px)');
+  var fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var SEL = '.vid-card, .nf-card, .ppf-feat, .pd-steps li, .faq-list details, .biz-tag, .slider-box';
+  var VAR = { 'nf-card':'tilt', 'vid-card':'tilt', 'slider-box':'zoom', 'biz-tag':'left' };
+
+  function done(el){ el.classList.add('done'); }
+  var io = new IntersectionObserver(function(entries){
+    var inn = entries.filter(function(e){ return e.isIntersecting; })
+                     .sort(function(a,b){ return a.boundingClientRect.top - b.boundingClientRect.top || a.boundingClientRect.left - b.boundingClientRect.left; });
+    inn.forEach(function(e, i){
+      var el = e.target;
+      el.style.setProperty('--i', Math.min(i, 6));
+      el.classList.add('on');
+      clearTimeout(el._t); el._t = setTimeout(function(){ done(el); }, 900 + Math.min(i,6)*75);
+      if (!desk.matches) io.unobserve(el);
+    });
+    // En escritorio se repite: al salir por abajo vuelve a su estado inicial
+    entries.forEach(function(e){
+      if (!e.isIntersecting && e.boundingClientRect.top > 0 && desk.matches) {
+        clearTimeout(e.target._t); e.target.classList.remove('on','done','hot');
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  function observe(root){
+    (root || document).querySelectorAll(SEL).forEach(function(el){
+      if (el._anim || el.classList.contains('reveal')) return;
+      el._anim = 1;
+      el.classList.add('anim');
+      var k = Object.keys(VAR).find(function(c){ return el.classList.contains(c); });
+      if (k) { el.dataset.anim = VAR[k]; if (VAR[k] === 'tilt') el.classList.add('tilt'); }
+      if (reduce) { el.classList.add('on','done'); return; }
+      io.observe(el);
+    });
+  }
+  // Repite la entrada de las tarjetas visibles (al filtrar el portafolio)
+  function replay(root){
+    if (reduce) return;
+    var vis = Array.prototype.filter.call(root.querySelectorAll('.anim'), function(c){ return !c.hidden; });
+    vis.forEach(function(c){ clearTimeout(c._t); c.classList.remove('on','done','hot'); });
+    void root.offsetWidth;
+    vis.slice(0, 9).forEach(function(c, i){
+      c.style.setProperty('--i', i); c.classList.add('on');
+      c._t = setTimeout(function(){ done(c); }, 900 + i*75);
+    });
+    vis.slice(9).forEach(function(c){ c.classList.add('on'); done(c); });
+  }
+  window.WH_anim = { observe: observe, replay: replay };
+  observe(document);
+
+  // Portafolio: llega después desde designs.json
+  var nf = document.getElementById('nf-container');
+  if (nf) new MutationObserver(function(){ observe(nf); }).observe(nf, { childList: true });
+  var chips = document.getElementById('nfFilter');
+  if (chips) chips.addEventListener('click', function(e){
+    if (e.target.closest('.nf-chip')) requestAnimationFrame(function(){ replay(nf); });
+  });
+
+  if (reduce) return;
+
+  // Inclinación 3D + luz verde que sigue al cursor (solo con ratón)
+  if (fine) {
+    var cur = null, raf = 0, px = 0, py = 0;
+    function paint(){
+      raf = 0; if (!cur) return;
+      var r = cur.getBoundingClientRect(), x = (px - r.left) / r.width, y = (py - r.top) / r.height;
+      cur.style.setProperty('--ry', ((x - .5) * 12).toFixed(2) + 'deg');
+      cur.style.setProperty('--rx', ((.5 - y) * 12).toFixed(2) + 'deg');
+      cur.style.setProperty('--mx', (x * 100).toFixed(1) + '%');
+      cur.style.setProperty('--my', (y * 100).toFixed(1) + '%');
+    }
+    function leave(el){ el.classList.remove('hot'); el.style.removeProperty('--rx'); el.style.removeProperty('--ry'); }
+    document.addEventListener('pointermove', function(e){
+      var t = e.target.closest && e.target.closest('.tilt.done');
+      if (t !== cur) { if (cur) leave(cur); cur = t; if (cur) cur.classList.add('hot'); }
+      if (!cur) return;
+      px = e.clientX; py = e.clientY;
+      if (!raf) raf = requestAnimationFrame(paint);
+    }, { passive: true });
+    document.addEventListener('pointerleave', function(){ if (cur) { leave(cur); cur = null; } });
+  }
+
+  // Profundidad en la portada, barra de lectura y pasos del proceso
+  var hv = document.getElementById('hero-v1'), hf = document.getElementById('heroFeatured');
+  var bar = document.getElementById('scrollProg');
+  var lists = document.querySelectorAll('.pd-steps');
+  lists.forEach(function(l){ l.classList.add('track'); });
+  var ticking = false;
+  function frame(){
+    ticking = false;
+    var y = scrollY, h = innerHeight;
+    if (y < h * 1.2) {
+      if (hv) hv.style.setProperty('--py', (y * .28).toFixed(1) + 'px');
+      if (hf && desk.matches) hf.style.setProperty('--fy', (-y * .1).toFixed(1) + 'px');
+    }
+    var max = document.documentElement.scrollHeight - h;
+    if (bar) bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(y / max, 1) : 0).toFixed(4) + ')';
+    lists.forEach(function(l){
+      if (!l.offsetParent) return;
+      l.querySelectorAll('li').forEach(function(li){ li.classList.toggle('act', li.getBoundingClientRect().top < h * .72); });
+    });
+  }
+  addEventListener('scroll', function(){ if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, { passive: true });
+  addEventListener('resize', frame);
+  document.querySelectorAll('.pd-tab').forEach(function(t){ t.addEventListener('click', function(){ setTimeout(frame, 50); }); });
+  frame();
 })();
 </script>
 
